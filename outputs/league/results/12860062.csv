@@ -1,0 +1,33 @@
+EventID,EventDate,Tier,EventClass,Pilot,LoginID,Place,Deck,DeckGuess,LeaguePoints,SwissRank,SwissPoints,OMWP,GWP,OGWP
+12860062,2026-11-26,modern-rc-qualifier,Premier,ETBJezus,3040474,1,NEEDS_MANUAL_REVIEW,Dimir Midrange,10,6,18,0.73438,0.68421,0.65347
+12860062,2026-11-26,modern-rc-qualifier,Premier,hugofreitas1,1997683,2,NEEDS_MANUAL_REVIEW,Ruby Storm,8,5,21,0.55208,0.77778,0.51620
+12860062,2026-11-26,modern-rc-qualifier,Premier,Capriccioso,536053,3,NEEDS_MANUAL_REVIEW,Amulet Titan,6,2,21,0.60729,0.78947,0.54825
+12860062,2026-11-26,modern-rc-qualifier,Premier,moon11,1471145,4,NEEDS_MANUAL_REVIEW,Boros Energy,6,8,18,0.65625,0.63636,0.60400
+12860062,2026-11-26,modern-rc-qualifier,Premier,yunyu1234,3253656,5,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,4,1,21,0.69792,0.73684,0.61936
+12860062,2026-11-26,modern-rc-qualifier,Premier,Capitano_CL,535716,6,Broodscale Combo,,4,3,21,0.60104,0.75000,0.56130
+12860062,2026-11-26,modern-rc-qualifier,Premier,-yursus-,1619025,7,NEEDS_MANUAL_REVIEW,Prowess,4,4,21,0.58542,0.70000,0.55691
+12860062,2026-11-26,modern-rc-qualifier,Premier,Than,838193,8,NEEDS_MANUAL_REVIEW,Boros Energy,4,7,18,0.66354,0.65000,0.62427
+12860062,2026-11-26,modern-rc-qualifier,Premier,Nuserdog,2702142,9,Ruby Storm,,2,9,18,0.59896,0.70588,0.54391
+12860062,2026-11-26,modern-rc-qualifier,Premier,FranMtg,1640909,10,Boros Energy,,2,10,18,0.59747,0.63158,0.55420
+12860062,2026-11-26,modern-rc-qualifier,Premier,weluckyfew,2304922,11,NEEDS_MANUAL_REVIEW,Dimir Midrange,2,11,18,0.59375,0.66667,0.54988
+12860062,2026-11-26,modern-rc-qualifier,Premier,Jumba,2618500,12,Broodscale Combo,,2,12,18,0.58705,0.72222,0.54677
+12860062,2026-11-26,modern-rc-qualifier,Premier,Odin2015,3306092,13,NEEDS_MANUAL_REVIEW,Eldrazi Tron,2,13,18,0.58646,0.66667,0.55635
+12860062,2026-11-26,modern-rc-qualifier,Premier,Bradykiesling13,2026932,14,NEEDS_MANUAL_REVIEW,Eldrazi Tron,2,14,18,0.55878,0.68421,0.51582
+12860062,2026-11-26,modern-rc-qualifier,Premier,MynameisSylar,529976,15,NEEDS_MANUAL_REVIEW,WUG,2,15,18,0.55729,0.66667,0.51112
+12860062,2026-11-26,modern-rc-qualifier,Premier,ChaoticMTG,3117739,16,NEEDS_MANUAL_REVIEW,Azorius Control,2,16,18,0.55000,0.65000,0.52759
+12860062,2026-11-26,modern-rc-qualifier,Premier,makaaaa,3154401,17,Broodscale Combo,,0,17,18,0.53795,0.61905,0.51985
+12860062,2026-11-26,modern-rc-qualifier,Premier,LucasG1ggs,750888,18,NEEDS_MANUAL_REVIEW,WUG,0,18,18,0.53646,0.63636,0.52764
+12860062,2026-11-26,modern-rc-qualifier,Premier,optivial,3140486,19,NEEDS_MANUAL_REVIEW,Ruby Storm,0,19,18,0.45610,0.70000,0.44157
+12860062,2026-11-26,modern-rc-qualifier,Premier,grajtow,1168808,20,NEEDS_MANUAL_REVIEW,Ruby Storm,0,20,15,0.63229,0.50000,0.56951
+12860062,2026-11-26,modern-rc-qualifier,Premier,pepeteam,2272105,21,Broodscale Combo,,0,21,15,0.61979,0.57895,0.56582
+12860062,2026-11-26,modern-rc-qualifier,Premier,Evariel,2709546,22,NEEDS_MANUAL_REVIEW,Azorius Control,0,22,15,0.61310,0.65000,0.57787
+12860062,2026-11-26,modern-rc-qualifier,Premier,rastaf,254536,23,Rakdos Midrange,,0,23,15,0.59524,0.57895,0.55555
+12860062,2026-11-26,modern-rc-qualifier,Premier,esatheking,1237256,24,NEEDS_MANUAL_REVIEW,Prowess,0,24,15,0.59167,0.57895,0.54599
+12860062,2026-11-26,modern-rc-qualifier,Premier,Fatone,1182549,25,NEEDS_MANUAL_REVIEW,Ruby Storm,0,25,15,0.56399,0.54545,0.51823
+12860062,2026-11-26,modern-rc-qualifier,Premier,AlpInco,2212871,26,NEEDS_MANUAL_REVIEW,Eldrazi Tron,0,26,15,0.55893,0.63158,0.50591
+12860062,2026-11-26,modern-rc-qualifier,Premier,DylanGregory,2266067,27,NEEDS_MANUAL_REVIEW,Affinity,0,27,15,0.55417,0.57143,0.54735
+12860062,2026-11-26,modern-rc-qualifier,Premier,Rvng,649380,28,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,0,28,15,0.55208,0.57895,0.54518
+12860062,2026-11-26,modern-rc-qualifier,Premier,Athenani,3293663,29,NEEDS_MANUAL_REVIEW,Jeskai Energy,0,29,15,0.55000,0.59091,0.51515
+12860062,2026-11-26,modern-rc-qualifier,Premier,Mistakenn,2129541,30,NEEDS_MANUAL_REVIEW,Amulet Titan,0,30,15,0.52381,0.58824,0.53790
+12860062,2026-11-26,modern-rc-qualifier,Premier,Azzay0,1699326,31,NEEDS_MANUAL_REVIEW,Affinity,0,31,15,0.52083,0.57143,0.51038
+12860062,2026-11-26,modern-rc-qualifier,Premier,balltap,2772984,32,NEEDS_MANUAL_REVIEW,Belcher,0,32,15,0.51339,0.59091,0.49252

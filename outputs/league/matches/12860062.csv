@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860062,2026-11-26,modern-rc-qualifier,Premier,QF,hugofreitas1,1997683,-yursus-,1619025,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860062,2026-11-26,modern-rc-qualifier,Premier,QF,ETBJezus,3040474,Capitano_CL,535716,2,0,NEEDS_MANUAL_REVIEW,Broodscale Combo
+12860062,2026-11-26,modern-rc-qualifier,Premier,QF,Capriccioso,536053,Than,838193,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860062,2026-11-26,modern-rc-qualifier,Premier,QF,moon11,1471145,yunyu1234,3253656,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860062,2026-11-26,modern-rc-qualifier,Premier,SF,ETBJezus,3040474,Capriccioso,536053,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860062,2026-11-26,modern-rc-qualifier,Premier,SF,hugofreitas1,1997683,moon11,1471145,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860062,2026-11-26,modern-rc-qualifier,Premier,F,ETBJezus,3040474,hugofreitas1,1997683,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW

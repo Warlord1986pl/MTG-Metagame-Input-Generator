@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859861,2026-11-27,C32,Challenge,QF,ghostcherries_,3511609,Dioferreira,1950164,2,0,WUG,Dimir Midrange
+12859861,2026-11-27,C32,Challenge,QF,Urthstrype,702030,VizosMTG,3474034,2,1,Broodscale Combo,Jeskai Energy
+12859861,2026-11-27,C32,Challenge,QF,Nuserdog,2702142,Azzay0,1699326,2,1,Ruby Storm,Affinity
+12859861,2026-11-27,C32,Challenge,QF,GiestOfIWin,1564356,klien7,2564773,2,0,Boros Burn,Boros Energy
+12859861,2026-11-27,C32,Challenge,SF,ghostcherries_,3511609,Nuserdog,2702142,2,1,WUG,Ruby Storm
+12859861,2026-11-27,C32,Challenge,SF,Urthstrype,702030,GiestOfIWin,1564356,2,0,Broodscale Combo,Boros Burn
+12859861,2026-11-27,C32,Challenge,F,ghostcherries_,3511609,Urthstrype,702030,2,0,WUG,Broodscale Combo
