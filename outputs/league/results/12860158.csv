@@ -1,0 +1,33 @@
+EventID,EventDate,Tier,EventClass,Pilot,LoginID,Place,Deck,DeckGuess,LeaguePoints,SwissRank,SwissPoints,OMWP,GWP,OGWP
+12860158,2026-11-28,modern-showcase-challenge,Premier,O_danielakos,1017550,1,NEEDS_MANUAL_REVIEW,Prowess,10,7,21,0.66667,0.68182,0.58926
+12860158,2026-11-28,modern-showcase-challenge,Premier,Nuserdog,2702142,2,NEEDS_MANUAL_REVIEW,Ruby Storm,8,5,24,0.60494,0.85000,0.54870
+12860158,2026-11-28,modern-showcase-challenge,Premier,JS2,2774249,3,Broodscale Combo,,6,1,24,0.65926,0.69565,0.59919
+12860158,2026-11-28,modern-showcase-challenge,Premier,oosunq,1155358,4,NEEDS_MANUAL_REVIEW,Azorius Control,6,3,24,0.64198,0.80000,0.56082
+12860158,2026-11-28,modern-showcase-challenge,Premier,elBB,3003904,5,NEEDS_MANUAL_REVIEW,RG,4,2,24,0.65609,0.80952,0.57239
+12860158,2026-11-28,modern-showcase-challenge,Premier,mERAZED,3150538,6,NEEDS_MANUAL_REVIEW,Amulet Titan,4,4,24,0.62787,0.68000,0.59810
+12860158,2026-11-28,modern-showcase-challenge,Premier,grajtow,1168808,7,NEEDS_MANUAL_REVIEW,Ruby Storm,4,6,21,0.72046,0.63636,0.62971
+12860158,2026-11-28,modern-showcase-challenge,Premier,Hravv,3102003,8,NEEDS_MANUAL_REVIEW,Living End,4,8,21,0.66226,0.60870,0.60545
+12860158,2026-11-28,modern-showcase-challenge,Premier,DJ_DeSu,2424991,9,Ruby Storm,,2,9,21,0.65432,0.66667,0.58802
+12860158,2026-11-28,modern-showcase-challenge,Premier,niuwaid001,2372533,10,NEEDS_MANUAL_REVIEW,Broodscale Combo,2,10,21,0.64198,0.68182,0.57467
+12860158,2026-11-28,modern-showcase-challenge,Premier,jbl2311,3024004,11,NEEDS_MANUAL_REVIEW,Ruby Storm,2,11,21,0.62963,0.72727,0.58036
+12860158,2026-11-28,modern-showcase-challenge,Premier,EthanBird,2658587,12,Prowess,,2,12,21,0.61883,0.68182,0.58302
+12860158,2026-11-28,modern-showcase-challenge,Premier,ratabruta,2693418,13,Boros Energy,,2,13,21,0.60772,0.68182,0.55620
+12860158,2026-11-28,modern-showcase-challenge,Premier,marcofabrizi,1688660,14,Dimir Midrange,,2,14,21,0.60617,0.65217,0.54810
+12860158,2026-11-28,modern-showcase-challenge,Premier,WanderingOnes,840020,15,NEEDS_MANUAL_REVIEW,Affinity,2,15,21,0.59259,0.66667,0.53517
+12860158,2026-11-28,modern-showcase-challenge,Premier,Korp,3494195,16,NEEDS_MANUAL_REVIEW,Mono-Black Midrange,2,16,21,0.59259,0.65217,0.55644
+12860158,2026-11-28,modern-showcase-challenge,Premier,Selfeisek,2042214,17,NEEDS_MANUAL_REVIEW,Rakdos Midrange,0,17,21,0.57685,0.68182,0.53822
+12860158,2026-11-28,modern-showcase-challenge,Premier,ziofrancone,2676196,18,NEEDS_MANUAL_REVIEW,Azorius Control,0,18,21,0.55556,0.66667,0.51342
+12860158,2026-11-28,modern-showcase-challenge,Premier,yriel,2537131,19,Esper Blink,,0,19,21,0.55556,0.60870,0.51005
+12860158,2026-11-28,modern-showcase-challenge,Premier,thepensword,2164917,20,NEEDS_MANUAL_REVIEW,Prowess,0,20,21,0.54445,0.65217,0.53480
+12860158,2026-11-28,modern-showcase-challenge,Premier,MAFS,2121091,21,NEEDS_MANUAL_REVIEW,Eldrazi Tron,0,21,21,0.51195,0.66667,0.52471
+12860158,2026-11-28,modern-showcase-challenge,Premier,Yojak3,3565513,22,NEEDS_MANUAL_REVIEW,Affinity,0,22,21,0.50256,0.76190,0.48785
+12860158,2026-11-28,modern-showcase-challenge,Premier,Chaughey,926112,23,NEEDS_MANUAL_REVIEW,Affinity,0,23,18,0.66204,0.60000,0.58660
+12860158,2026-11-28,modern-showcase-challenge,Premier,Milkshake_,3270024,24,NEEDS_MANUAL_REVIEW,Neobrand,0,24,18,0.64815,0.54545,0.61152
+12860158,2026-11-28,modern-showcase-challenge,Premier,pepeteam,2272105,25,Broodscale Combo,,0,25,18,0.62346,0.61905,0.58138
+12860158,2026-11-28,modern-showcase-challenge,Premier,komattaman,2690217,26,Rakdos Midrange,,0,26,18,0.61596,0.56522,0.57387
+12860158,2026-11-28,modern-showcase-challenge,Premier,VitorCarvalho01,3295882,27,Amulet Titan,,0,27,18,0.61235,0.60870,0.56012
+12860158,2026-11-28,modern-showcase-challenge,Premier,kobayui,1857196,28,NEEDS_MANUAL_REVIEW,Affinity,0,28,18,0.60000,0.63158,0.55570
+12860158,2026-11-28,modern-showcase-challenge,Premier,AverageHasteEnjoyer,3346301,29,NEEDS_MANUAL_REVIEW,Amulet Titan,0,29,18,0.59259,0.63636,0.54058
+12860158,2026-11-28,modern-showcase-challenge,Premier,EMG70679,3592019,30,NEEDS_MANUAL_REVIEW,Azorius Control,0,30,18,0.58333,0.56522,0.53957
+12860158,2026-11-28,modern-showcase-challenge,Premier,PrismaticRich,2838811,31,NEEDS_MANUAL_REVIEW,Neobrand,0,31,18,0.58148,0.65217,0.53825
+12860158,2026-11-28,modern-showcase-challenge,Premier,Boin,181637,32,NEEDS_MANUAL_REVIEW,Esper Blink,0,32,18,0.58025,0.53846,0.54957

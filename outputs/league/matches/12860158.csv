@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860158,2026-11-28,modern-showcase-challenge,Premier,QF,Nuserdog,2702142,mERAZED,3150538,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860158,2026-11-28,modern-showcase-challenge,Premier,QF,O_danielakos,1017550,elBB,3003904,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860158,2026-11-28,modern-showcase-challenge,Premier,QF,oosunq,1155358,grajtow,1168808,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860158,2026-11-28,modern-showcase-challenge,Premier,QF,JS2,2774249,Hravv,3102003,1,0,Broodscale Combo,NEEDS_MANUAL_REVIEW
+12860158,2026-11-28,modern-showcase-challenge,Premier,SF,O_danielakos,1017550,oosunq,1155358,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860158,2026-11-28,modern-showcase-challenge,Premier,SF,Nuserdog,2702142,JS2,2774249,2,0,NEEDS_MANUAL_REVIEW,Broodscale Combo
+12860158,2026-11-28,modern-showcase-challenge,Premier,F,O_danielakos,1017550,Nuserdog,2702142,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW

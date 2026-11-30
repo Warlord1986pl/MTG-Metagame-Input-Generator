@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859867,2026-11-28,C16,Challenge,QF,EthanBird,2658587,EsperWTB,3144094,2,1,Prowess,Ruby Storm
+12859867,2026-11-28,C16,Challenge,QF,sioutis_kk,3499660,AlpInco,2212871,2,0,Affinity,Tron
+12859867,2026-11-28,C16,Challenge,QF,Hovsgaard,1680841,bubblywubblytubbler,3298193,2,0,Ruby Storm,Boros Energy
+12859867,2026-11-28,C16,Challenge,QF,RespectTheCat,2788118,Imaeda,1304755,2,0,Esper Blink,Rakdos Midrange
+12859867,2026-11-28,C16,Challenge,SF,RespectTheCat,2788118,EthanBird,2658587,2,0,Esper Blink,Prowess
+12859867,2026-11-28,C16,Challenge,SF,sioutis_kk,3499660,Hovsgaard,1680841,2,0,Affinity,Ruby Storm
+12859867,2026-11-28,C16,Challenge,F,RespectTheCat,2788118,sioutis_kk,3499660,2,1,Esper Blink,Affinity

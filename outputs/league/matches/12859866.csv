@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859866,2026-11-28,C32,Challenge,QF,nahuel10,1942357,musasabi,1210536,2,1,Azorius Control,RG
+12859866,2026-11-28,C32,Challenge,QF,Game_Night,2657742,WalrusRunner,3133945,2,1,Tron,Rakdos Midrange
+12859866,2026-11-28,C32,Challenge,QF,xfile,2449332,Kollslaw,3311758,2,1,Azorius Blink,Goryo's Vengeance
+12859866,2026-11-28,C32,Challenge,QF,yolad,3342362,FranMtg,1640909,2,0,Grixis Reanimator,Boros Energy
+12859866,2026-11-28,C32,Challenge,SF,yolad,3342362,Game_Night,2657742,2,1,Grixis Reanimator,Tron
+12859866,2026-11-28,C32,Challenge,SF,xfile,2449332,nahuel10,1942357,2,0,Azorius Blink,Azorius Control
+12859866,2026-11-28,C32,Challenge,F,yolad,3342362,xfile,2449332,2,0,Grixis Reanimator,Azorius Blink
