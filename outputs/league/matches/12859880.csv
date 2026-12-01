@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859880,2026-11-29,C32,Challenge,QF,DelverOfBolts,2688845,__BMJ__,1870388,2,0,Dimir Midrange,Broodscale Combo
+12859880,2026-11-29,C32,Challenge,QF,JS2,2774249,BranniganLaw,1193937,2,1,Broodscale Combo,Living End
+12859880,2026-11-29,C32,Challenge,QF,Rudokant,2685092,Lightspirit,3222070,2,1,Through the Breach,Eldrazi Ramp
+12859880,2026-11-29,C32,Challenge,QF,Mistakenn,2129541,klien7,2564773,2,0,Amulet Titan,Boros Energy
+12859880,2026-11-29,C32,Challenge,SF,DelverOfBolts,2688845,Mistakenn,2129541,2,1,Dimir Midrange,Amulet Titan
+12859880,2026-11-29,C32,Challenge,SF,JS2,2774249,Rudokant,2685092,2,1,Broodscale Combo,Through the Breach
+12859880,2026-11-29,C32,Challenge,F,DelverOfBolts,2688845,JS2,2774249,2,1,Dimir Midrange,Broodscale Combo

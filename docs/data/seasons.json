@@ -14,6 +14,13 @@
       "season": "Autumn 2026",
       "slug": "Autumn_2026",
       "startDate": "2026-09-01"
+    },
+    {
+      "endDate": "2027-03-01",
+      "isCurrent": false,
+      "season": "Winter 2026/27",
+      "slug": "Winter_2026-27",
+      "startDate": "2026-12-01"
     }
   ]
 }
