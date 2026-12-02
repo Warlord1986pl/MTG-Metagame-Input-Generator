@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859888,2026-11-30,C32,Challenge,QF,Jumba,2618500,leandru,1546166,2,1,Broodscale Combo,Eldrazi Tron
+12859888,2026-11-30,C32,Challenge,QF,MystikHawk,2626857,nahuel10,1942357,2,1,Boros Energy,Azorius Control
+12859888,2026-11-30,C32,Challenge,QF,Cachorrowo,2720911,musasabi,1210536,2,0,Ruby Storm,RG
+12859888,2026-11-30,C32,Challenge,QF,zturchan,476834,Elfoman_br,2911871,2,1,Devoted Combo,Boros Energy
+12859888,2026-11-30,C32,Challenge,SF,Cachorrowo,2720911,MystikHawk,2626857,2,1,Ruby Storm,Boros Energy
+12859888,2026-11-30,C32,Challenge,SF,zturchan,476834,Jumba,2618500,2,1,Devoted Combo,Broodscale Combo
+12859888,2026-11-30,C32,Challenge,F,zturchan,476834,Cachorrowo,2720911,2,0,Devoted Combo,Ruby Storm
