@@ -1,0 +1,61 @@
+{
+  "LateArrivals": [
+    {
+      "EventDate": "2026-12-01",
+      "EventID": "12859897",
+      "IngestedAt": "2026-12-03T01:18:35Z",
+      "WindowClose": "2026-12-02",
+      "WindowStart": "2026-11-25"
+    },
+    {
+      "EventDate": "2026-12-01",
+      "EventID": "12859903",
+      "IngestedAt": "2026-12-03T01:18:35Z",
+      "WindowClose": "2026-12-02",
+      "WindowStart": "2026-11-25"
+    }
+  ],
+  "RankChangeAnchor": "2026-12-02",
+  "as_of": "2026-12-03",
+  "events": [
+    {
+      "date": "2026-12-01",
+      "event_id": "12859897",
+      "rows": 32,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-01",
+      "event_id": "12859903",
+      "rows": 32,
+      "type": "challenge"
+    }
+  ],
+  "events_challenge": 2,
+  "events_premier": 0,
+  "events_total": 2,
+  "generated_at": "2026-12-03T01:18:56Z",
+  "pilots_scoring": 32,
+  "pilots_total": 62,
+  "points_total": 62,
+  "results_csv_sha256": "b9b44265c67915d2e493ef6f089ed8e159d939413c1862d7a8bfb3c547ec5aba",
+  "season": "Winter 2026/27",
+  "season_end": "2027-03-01",
+  "season_start": "2026-12-01",
+  "starts_total": 64,
+  "validation": {
+    "all_passed": true,
+    "checks": [
+      {
+        "name": "placement_integrity",
+        "offending": [],
+        "passed": true
+      },
+      {
+        "name": "reconciliation_with_season_table",
+        "offending": [],
+        "passed": true
+      }
+    ]
+  }
+}

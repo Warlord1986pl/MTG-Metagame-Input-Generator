@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859897,2026-12-01,C16,Challenge,QF,kthanakit26,2122697,esatheking,1237256,2,1,Tron,Land Destruction
+12859897,2026-12-01,C16,Challenge,QF,ziofrancone,2676196,musasabi,1210536,2,0,Grixis Reanimator,RG
+12859897,2026-12-01,C16,Challenge,QF,manohito,2908947,chagu,3315179,2,1,Affinity,Living End
+12859897,2026-12-01,C16,Challenge,QF,JPA93,1181017,_Stream,1540808,2,1,Neobrand,Boros Energy
+12859897,2026-12-01,C16,Challenge,SF,JPA93,1181017,manohito,2908947,2,1,Neobrand,Affinity
+12859897,2026-12-01,C16,Challenge,SF,ziofrancone,2676196,kthanakit26,2122697,2,0,Grixis Reanimator,Tron
+12859897,2026-12-01,C16,Challenge,F,ziofrancone,2676196,JPA93,1181017,2,1,Grixis Reanimator,Neobrand

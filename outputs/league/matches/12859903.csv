@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859903,2026-12-01,C32,Challenge,QF,Cachorrowo,2720911,Rvng,649380,2,0,Ruby Storm,Goryo's Vengeance
+12859903,2026-12-01,C32,Challenge,QF,LucasG1ggs,750888,MisterTwin,3190187,2,0,Rakdos Midrange,Neobrand
+12859903,2026-12-01,C32,Challenge,QF,nahuel10,1942357,Odin2015,3306092,2,0,Azorius Control,Eldrazi Tron
+12859903,2026-12-01,C32,Challenge,QF,Oscar_Franco,2114194,stefansson30952,3405508,2,0,Azorius Control,Land Destruction
+12859903,2026-12-01,C32,Challenge,SF,nahuel10,1942357,LucasG1ggs,750888,2,0,Azorius Control,Rakdos Midrange
+12859903,2026-12-01,C32,Challenge,SF,Oscar_Franco,2114194,Cachorrowo,2720911,2,1,Azorius Control,Ruby Storm
+12859903,2026-12-01,C32,Challenge,F,nahuel10,1942357,Oscar_Franco,2114194,2,0,Azorius Control,Azorius Control
