@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12859905,2026-12-02,C32,Challenge,QF,Kollslaw,3311758,solaec0501,1773910,2,0,Amulet Titan,Affinity
+12859905,2026-12-02,C32,Challenge,QF,soggymeatball,2127900,Dopedafi,139002,2,0,Sultai Ritual,Dimir Midrange
+12859905,2026-12-02,C32,Challenge,QF,Venom01,3535587,MAFS,2121091,2,1,Rakdos Midrange,Tron
+12859905,2026-12-02,C32,Challenge,QF,YungDingo,2928451,stefansson30952,3405508,2,1,Prowess,Land Destruction
+12859905,2026-12-02,C32,Challenge,SF,Venom01,3535587,Kollslaw,3311758,2,0,Rakdos Midrange,Amulet Titan
+12859905,2026-12-02,C32,Challenge,SF,soggymeatball,2127900,YungDingo,2928451,2,1,Sultai Ritual,Prowess
+12859905,2026-12-02,C32,Challenge,F,Venom01,3535587,soggymeatball,2127900,2,0,Rakdos Midrange,Sultai Ritual

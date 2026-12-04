@@ -492,7 +492,7 @@
     }
   ],
   "RankChangeAnchor": "2026-11-29",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "events": [
     {
       "date": "2026-09-01",
@@ -1524,7 +1524,7 @@
   "events_challenge": 166,
   "events_premier": 5,
   "events_total": 171,
-  "generated_at": "2026-12-03T01:18:53Z",
+  "generated_at": "2026-12-04T01:17:19Z",
   "pilots_scoring": 870,
   "pilots_total": 1302,
   "points_total": 5456,
