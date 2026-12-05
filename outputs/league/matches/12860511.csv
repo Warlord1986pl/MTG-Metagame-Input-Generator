@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860511,2026-12-03,C32,Challenge,QF,Grogore,2664302,JPA93,1181017,2,1,Prowess,Prowess
+12860511,2026-12-03,C32,Challenge,QF,sokos13,486439,HolaChico,3485421,2,0,Esper Blink,Prowess
+12860511,2026-12-03,C32,Challenge,QF,MeninoNey,2903591,Clesss,2250193,2,0,Living End,Esper Blink
+12860511,2026-12-03,C32,Challenge,QF,moon11,1471145,potter24,3112737,2,1,Boros Energy,Azorius Control
+12860511,2026-12-03,C32,Challenge,SF,sokos13,486439,MeninoNey,2903591,2,1,Esper Blink,Living End
+12860511,2026-12-03,C32,Challenge,SF,Grogore,2664302,moon11,1471145,2,0,Prowess,Boros Energy
+12860511,2026-12-03,C32,Challenge,F,sokos13,486439,Grogore,2664302,2,0,Esper Blink,Prowess
