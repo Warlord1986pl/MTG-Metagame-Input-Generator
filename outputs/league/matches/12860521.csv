@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860521,2026-12-04,C32,Challenge,QF,kanister,1205292,NickBolas90,2921975,2,1,Amulet Titan,Yawgmoth
+12860521,2026-12-04,C32,Challenge,QF,Xwhale,1428769,AgentLion09,3086481,2,1,Esper Blink,Prowess
+12860521,2026-12-04,C32,Challenge,QF,VampireDiaries,2283377,el-pollo-lolo,2636302,2,1,Dimir Midrange,Boros Energy
+12860521,2026-12-04,C32,Challenge,QF,yriel,2537131,Cachorrowo,2720911,2,0,Esper Blink,Ruby Storm
+12860521,2026-12-04,C32,Challenge,SF,VampireDiaries,2283377,Xwhale,1428769,2,0,Dimir Midrange,Esper Blink
+12860521,2026-12-04,C32,Challenge,SF,kanister,1205292,yriel,2537131,2,0,Amulet Titan,Esper Blink
+12860521,2026-12-04,C32,Challenge,F,kanister,1205292,VampireDiaries,2283377,2,1,Amulet Titan,Dimir Midrange

@@ -15,8 +15,8 @@
       "WindowStart": "2026-11-25"
     }
   ],
-  "RankChangeAnchor": "2026-12-04",
-  "as_of": "2026-12-05",
+  "RankChangeAnchor": "2026-12-05",
+  "as_of": "2026-12-06",
   "events": [
     {
       "date": "2026-12-01",
@@ -41,20 +41,26 @@
       "event_id": "12860511",
       "rows": 32,
       "type": "challenge"
+    },
+    {
+      "date": "2026-12-04",
+      "event_id": "12860521",
+      "rows": 32,
+      "type": "challenge"
     }
   ],
-  "events_challenge": 4,
+  "events_challenge": 5,
   "events_premier": 0,
-  "events_total": 4,
-  "generated_at": "2026-12-05T00:17:14Z",
-  "pilots_scoring": 59,
-  "pilots_total": 103,
-  "points_total": 124,
-  "results_csv_sha256": "76d0dfb08a995acd3e326cad5b96d1eb4fba2f194fb2b8908cb86908e75ffa7c",
+  "events_total": 5,
+  "generated_at": "2026-12-06T00:17:24Z",
+  "pilots_scoring": 71,
+  "pilots_total": 126,
+  "points_total": 155,
+  "results_csv_sha256": "efe6cb58194b4aed396dd0a0b739985126f34bf9c1b9e059e82771e8aefe807b",
   "season": "Winter 2026/27",
   "season_end": "2027-03-01",
   "season_start": "2026-12-01",
-  "starts_total": 128,
+  "starts_total": 160,
   "validation": {
     "all_passed": true,
     "checks": [
