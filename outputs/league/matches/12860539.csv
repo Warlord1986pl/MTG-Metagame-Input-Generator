@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860539,2026-12-05,C32,Challenge,QF,Limetrout,3116970,VitorCarvalho01,3295882,2,1,Esper Blink,Amulet Titan
+12860539,2026-12-05,C32,Challenge,QF,Smallforest,2651001,Sarlanga,643454,2,0,Affinity,Boros Energy
+12860539,2026-12-05,C32,Challenge,QF,Mistakenn,2129541,JakeTMS,2931233,2,1,Amulet Titan,Prowess
+12860539,2026-12-05,C32,Challenge,QF,Kollslaw,3311758,KelMasterP,390789,2,0,Amulet Titan,Rakdos Midrange
+12860539,2026-12-05,C32,Challenge,SF,Smallforest,2651001,Limetrout,3116970,2,0,Affinity,Esper Blink
+12860539,2026-12-05,C32,Challenge,SF,Kollslaw,3311758,Mistakenn,2129541,2,0,Amulet Titan,Amulet Titan
+12860539,2026-12-05,C32,Challenge,F,Kollslaw,3311758,Smallforest,2651001,2,1,Amulet Titan,Affinity

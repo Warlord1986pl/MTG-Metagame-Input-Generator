@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860535,2026-12-05,C16,Challenge,QF,sioutis_kk,3499660,komattaman,2690217,2,0,Affinity,Rakdos Midrange
+12860535,2026-12-05,C16,Challenge,QF,albert62,1574579,Preparation,3190603,2,1,Esper Blink,Amulet Titan
+12860535,2026-12-05,C16,Challenge,QF,Smallforest,2651001,musasabi,1210536,2,1,Affinity,RG
+12860535,2026-12-05,C16,Challenge,QF,nahuel10,1942357,maear,2645032,2,0,Azorius Control,Rakdos Midrange
+12860535,2026-12-05,C16,Challenge,SF,Smallforest,2651001,sioutis_kk,3499660,2,0,Affinity,Affinity
+12860535,2026-12-05,C16,Challenge,SF,nahuel10,1942357,albert62,1574579,2,1,Azorius Control,Esper Blink
+12860535,2026-12-05,C16,Challenge,F,Smallforest,2651001,nahuel10,1942357,2,0,Affinity,Azorius Control

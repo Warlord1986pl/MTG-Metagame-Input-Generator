@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860534,2026-12-05,C32,Challenge,QF,xfile,2449332,MisterTwin,3190187,2,0,Prowess,Grixis Reanimator
+12860534,2026-12-05,C32,Challenge,QF,gingeralegames,3394612,AwesomPossum,2923148,2,1,Dimir Midrange,Yawgmoth
+12860534,2026-12-05,C32,Challenge,QF,EsperWTB,3144094,Kollslaw,3311758,2,1,Ruby Storm,Amulet Titan
+12860534,2026-12-05,C32,Challenge,QF,gazmon48,1636994,bananadisaster,3442638,2,1,Land Destruction,Prowess
+12860534,2026-12-05,C32,Challenge,SF,gazmon48,1636994,xfile,2449332,2,1,Land Destruction,Prowess
+12860534,2026-12-05,C32,Challenge,SF,gingeralegames,3394612,EsperWTB,3144094,2,0,Dimir Midrange,Ruby Storm
+12860534,2026-12-05,C32,Challenge,F,gingeralegames,3394612,gazmon48,1636994,2,0,Dimir Midrange,Land Destruction

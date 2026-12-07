@@ -1,0 +1,33 @@
+EventID,EventDate,Tier,EventClass,Pilot,LoginID,Place,Deck,DeckGuess,LeaguePoints,SwissRank,SwissPoints,OMWP,GWP,OGWP
+12860503,2026-12-05,modern-showcase-qualifier,Premier,ls149950,1862893,1,NEEDS_MANUAL_REVIEW,Affinity,10,7,12,0.55556,0.66667,0.52222
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Xwhale,1428769,2,NEEDS_MANUAL_REVIEW,Esper Blink,8,1,15,0.63889,0.66667,0.58376
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Nuserdog,2702142,3,NEEDS_MANUAL_REVIEW,Ruby Storm,6,5,12,0.63889,0.60000,0.58773
+12860503,2026-12-05,modern-showcase-qualifier,Premier,grajtow,1168808,4,NEEDS_MANUAL_REVIEW,Ruby Storm,6,6,12,0.58333,0.64286,0.54479
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Pardub,3086474,5,NEEDS_MANUAL_REVIEW,Neobrand,4,2,15,0.60000,0.76923,0.56357
+12860503,2026-12-05,modern-showcase-qualifier,Premier,yang2399,2642214,6,Affinity,,4,3,15,0.55556,0.71429,0.52512
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Odin2015,3306092,7,NEEDS_MANUAL_REVIEW,Eldrazi Tron,4,4,15,0.52778,0.66667,0.50397
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Cachorrowo,2720911,8,NEEDS_MANUAL_REVIEW,Ruby Storm,4,8,12,0.52778,0.56250,0.53589
+12860503,2026-12-05,modern-showcase-qualifier,Premier,musasabi,1210536,9,NEEDS_MANUAL_REVIEW,RG,2,9,12,0.50000,0.58824,0.48869
+12860503,2026-12-05,modern-showcase-qualifier,Premier,kanister,1205292,10,Amulet Titan,,2,10,12,0.47222,0.71429,0.45639
+12860503,2026-12-05,modern-showcase-qualifier,Premier,MayoDominaria,1112102,11,NEEDS_MANUAL_REVIEW,Boros Energy,2,11,12,0.47222,0.60000,0.47174
+12860503,2026-12-05,modern-showcase-qualifier,Premier,McWinSauce,803141,12,NEEDS_MANUAL_REVIEW,Land Destruction,2,12,9,0.63889,0.50000,0.57867
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Aced5,10594,13,NEEDS_MANUAL_REVIEW,Esper Blink,2,13,9,0.61111,0.53333,0.58255
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Kihara_Works,2278761,14,NEEDS_MANUAL_REVIEW,Affinity,2,14,9,0.58333,0.46667,0.56032
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Porks,2796105,15,NEEDS_MANUAL_REVIEW,Tron,2,15,9,0.55556,0.50000,0.53175
+12860503,2026-12-05,modern-showcase-qualifier,Premier,O_danielakos,1017550,16,NEEDS_MANUAL_REVIEW,Prowess,2,16,9,0.55555,0.46667,0.51819
+12860503,2026-12-05,modern-showcase-qualifier,Premier,reidq7,3155916,17,Amulet Titan,,0,17,9,0.53333,0.46154,0.53350
+12860503,2026-12-05,modern-showcase-qualifier,Premier,BABOO25,3376666,18,NEEDS_MANUAL_REVIEW,Prowess,0,18,9,0.50000,0.50000,0.49449
+12860503,2026-12-05,modern-showcase-qualifier,Premier,rastaf,254536,19,Boros Energy,,0,19,9,0.47222,0.53333,0.47432
+12860503,2026-12-05,modern-showcase-qualifier,Premier,DskBayWolf,3220713,20,NEEDS_MANUAL_REVIEW,Esper Blink,0,20,9,0.44444,0.46667,0.46091
+12860503,2026-12-05,modern-showcase-qualifier,Premier,el-pollo-lolo,2636302,21,Boros Energy,,0,21,9,0.41667,0.52941,0.42483
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Venom01,3535587,22,Rakdos Midrange,,0,22,6,0.58333,0.37500,0.54171
+12860503,2026-12-05,modern-showcase-qualifier,Premier,mERAZED,3150538,23,Amulet Titan,,0,23,6,0.53333,0.35714,0.52571
+12860503,2026-12-05,modern-showcase-qualifier,Premier,TonyScapone,2391802,24,NEEDS_MANUAL_REVIEW,Ruby Storm,0,24,6,0.52778,0.41176,0.50486
+12860503,2026-12-05,modern-showcase-qualifier,Premier,JS2,2774249,25,Prowess,,0,25,6,0.50000,0.40000,0.48643
+12860503,2026-12-05,modern-showcase-qualifier,Premier,elBB,3003904,26,Affinity,,0,26,6,0.47222,0.35714,0.48169
+12860503,2026-12-05,modern-showcase-qualifier,Premier,ETBJezus,3040474,27,Dimir Midrange,,0,27,6,0.46666,0.35714,0.46302
+12860503,2026-12-05,modern-showcase-qualifier,Premier,RigelWeenie,1923667,28,NEEDS_MANUAL_REVIEW,Prowess,0,28,3,0.53333,0.35714,0.49143
+12860503,2026-12-05,modern-showcase-qualifier,Premier,BERNASTORRES,1049119,29,NEEDS_MANUAL_REVIEW,Esper Blink,0,29,3,0.45833,0.36364,0.48682
+12860503,2026-12-05,modern-showcase-qualifier,Premier,oosunq,1155358,30,NEEDS_MANUAL_REVIEW,Esper Blink,0,30,0,0.66667,0.00000,0.61555
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Hravv,3102003,31,Living End,,0,31,0,0.58333,0.33333,0.53334
+12860503,2026-12-05,modern-showcase-qualifier,Premier,Grendalos,2761697,32,Dimir Midrange,,0,32,0,0.50000,0.20000,0.49804

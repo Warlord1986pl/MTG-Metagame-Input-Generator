@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860503,2026-12-05,modern-showcase-qualifier,Premier,QF,grajtow,1168808,yang2399,2642214,2,0,NEEDS_MANUAL_REVIEW,Affinity
+12860503,2026-12-05,modern-showcase-qualifier,Premier,QF,ls149950,1862893,Pardub,3086474,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860503,2026-12-05,modern-showcase-qualifier,Premier,QF,Xwhale,1428769,Cachorrowo,2720911,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860503,2026-12-05,modern-showcase-qualifier,Premier,QF,Nuserdog,2702142,Odin2015,3306092,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860503,2026-12-05,modern-showcase-qualifier,Premier,SF,ls149950,1862893,grajtow,1168808,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860503,2026-12-05,modern-showcase-qualifier,Premier,SF,Xwhale,1428769,Nuserdog,2702142,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12860503,2026-12-05,modern-showcase-qualifier,Premier,F,ls149950,1862893,Xwhale,1428769,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
