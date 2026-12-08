@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860533,2026-12-06,C32,Challenge,QF,Odin2015,3306092,Nedense,3490221,2,1,Eldrazi Tron,Boros Energy
+12860533,2026-12-06,C32,Challenge,QF,FynnOfBlood,2799885,Terminus0,2180371,2,0,Eldrazi Tron,Prowess
+12860533,2026-12-06,C32,Challenge,QF,St1ffler,3488068,peter780108,1742159,2,0,Esper Blink,Esper Blink
+12860533,2026-12-06,C32,Challenge,QF,solaec0501,1773910,Rarian,331207,2,1,Affinity,Affinity
+12860533,2026-12-06,C32,Challenge,SF,solaec0501,1773910,FynnOfBlood,2799885,2,1,Affinity,Eldrazi Tron
+12860533,2026-12-06,C32,Challenge,SF,St1ffler,3488068,Odin2015,3306092,2,1,Esper Blink,Eldrazi Tron
+12860533,2026-12-06,C32,Challenge,F,solaec0501,1773910,St1ffler,3488068,2,1,Affinity,Esper Blink

@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860528,2026-12-06,C32,Challenge,QF,renatoaraujo,864036,oOMegaGenesis,1857598,2,0,Esper Blink,Thopter Combo
+12860528,2026-12-06,C32,Challenge,QF,Lightspirit,3222070,Cachorrowo,2720911,2,1,Azorius Control,Ruby Storm
+12860528,2026-12-06,C32,Challenge,QF,lilianna1989,2842847,Redman1034,3363119,2,1,Affinity,Goryo's Vengeance
+12860528,2026-12-06,C32,Challenge,QF,hugofreitas1,1997683,Evariel,2709546,2,1,Ruby Storm,Neobrand
+12860528,2026-12-06,C32,Challenge,SF,Lightspirit,3222070,hugofreitas1,1997683,2,0,Azorius Control,Ruby Storm
+12860528,2026-12-06,C32,Challenge,SF,lilianna1989,2842847,renatoaraujo,864036,2,1,Affinity,Esper Blink
+12860528,2026-12-06,C32,Challenge,F,lilianna1989,2842847,Lightspirit,3222070,2,0,Affinity,Azorius Control
