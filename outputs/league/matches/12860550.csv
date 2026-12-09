@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860550,2026-12-07,C32,Challenge,QF,mami,3036534,Terminus0,2180371,2,0,Boros Energy,Prowess
+12860550,2026-12-07,C32,Challenge,QF,hugofreitas1,1997683,Capitano_CL,535716,2,1,Ruby Storm,Boros Energy
+12860550,2026-12-07,C32,Challenge,QF,BressD1,1940271,pepeteam,2272105,2,1,Dimir Midrange,Goryo's Vengeance
+12860550,2026-12-07,C32,Challenge,QF,Pleyboy,2822464,Nougatygoodness,3486956,2,1,Domain Zoo,Boros Energy
+12860550,2026-12-07,C32,Challenge,SF,BressD1,1940271,mami,3036534,2,1,Dimir Midrange,Boros Energy
+12860550,2026-12-07,C32,Challenge,SF,Pleyboy,2822464,hugofreitas1,1997683,2,1,Domain Zoo,Ruby Storm
+12860550,2026-12-07,C32,Challenge,F,BressD1,1940271,Pleyboy,2822464,2,0,Dimir Midrange,Domain Zoo

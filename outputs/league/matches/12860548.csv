@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860548,2026-12-07,C32,Challenge,QF,tailorman,1174124,solaec0501,1773910,2,1,Dimir Midrange,Affinity
+12860548,2026-12-07,C32,Challenge,QF,kattsu,3405528,Tinker147,3179421,2,1,Rakdos Midrange,Affinity
+12860548,2026-12-07,C32,Challenge,QF,Capitano_CL,535716,leandru,1546166,2,0,Boros Energy,Eldrazi Tron
+12860548,2026-12-07,C32,Challenge,QF,GigaChadSigmaMale,3085636,Botboy,3165422,2,1,Eldrazi Tron,Azorius Control
+12860548,2026-12-07,C32,Challenge,SF,kattsu,3405528,tailorman,1174124,2,0,Rakdos Midrange,Dimir Midrange
+12860548,2026-12-07,C32,Challenge,SF,Capitano_CL,535716,GigaChadSigmaMale,3085636,2,0,Boros Energy,Eldrazi Tron
+12860548,2026-12-07,C32,Challenge,F,Capitano_CL,535716,kattsu,3405528,2,1,Boros Energy,Rakdos Midrange
