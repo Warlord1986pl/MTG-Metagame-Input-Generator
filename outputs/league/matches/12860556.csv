@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860556,2026-12-08,C32,Challenge,QF,kattsu,3405528,bubblywubblytubbler,3298193,2,1,Rakdos Midrange,Boros Energy
+12860556,2026-12-08,C32,Challenge,QF,tailorman,1174124,komattaman,2690217,2,0,Dimir Midrange,UBR
+12860556,2026-12-08,C32,Challenge,QF,Gavin5499,1109237,mei0024,2253154,2,1,Boros Energy,Jeskai Energy
+12860556,2026-12-08,C32,Challenge,QF,hugofreitas1,1997683,DemianDesposito10,2747375,2,0,Ruby Storm,Boros Energy
+12860556,2026-12-08,C32,Challenge,SF,hugofreitas1,1997683,tailorman,1174124,2,1,Ruby Storm,Dimir Midrange
+12860556,2026-12-08,C32,Challenge,SF,Gavin5499,1109237,kattsu,3405528,2,1,Boros Energy,Rakdos Midrange
+12860556,2026-12-08,C32,Challenge,F,Gavin5499,1109237,hugofreitas1,1997683,2,0,Boros Energy,Ruby Storm

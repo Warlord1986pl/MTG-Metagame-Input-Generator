@@ -27,10 +27,31 @@
       "IngestedAt": "2026-12-09T00:17:45Z",
       "WindowClose": "2026-12-09",
       "WindowStart": "2026-12-02"
+    },
+    {
+      "EventDate": "2026-12-08",
+      "EventID": "12860556",
+      "IngestedAt": "2026-12-10T00:18:55Z",
+      "WindowClose": "2026-12-09",
+      "WindowStart": "2026-12-02"
+    },
+    {
+      "EventDate": "2026-12-08",
+      "EventID": "12860557",
+      "IngestedAt": "2026-12-10T00:18:55Z",
+      "WindowClose": "2026-12-09",
+      "WindowStart": "2026-12-02"
+    },
+    {
+      "EventDate": "2026-12-08",
+      "EventID": "12860563",
+      "IngestedAt": "2026-12-10T00:18:55Z",
+      "WindowClose": "2026-12-09",
+      "WindowStart": "2026-12-02"
     }
   ],
-  "RankChangeAnchor": "2026-12-08",
-  "as_of": "2026-12-09",
+  "RankChangeAnchor": "2026-12-09",
+  "as_of": "2026-12-10",
   "events": [
     {
       "date": "2026-12-01",
@@ -109,20 +130,38 @@
       "event_id": "12860550",
       "rows": 32,
       "type": "challenge"
+    },
+    {
+      "date": "2026-12-08",
+      "event_id": "12860556",
+      "rows": 32,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-08",
+      "event_id": "12860557",
+      "rows": 28,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-08",
+      "event_id": "12860563",
+      "rows": 32,
+      "type": "challenge"
     }
   ],
-  "events_challenge": 12,
+  "events_challenge": 15,
   "events_premier": 1,
-  "events_total": 13,
-  "generated_at": "2026-12-09T00:18:09Z",
-  "pilots_scoring": 158,
-  "pilots_total": 263,
-  "points_total": 434,
-  "results_csv_sha256": "5c441b733987851a3008ed0e185651c19545f98b9a1575226edd6773aef16460",
+  "events_total": 16,
+  "generated_at": "2026-12-10T00:19:18Z",
+  "pilots_scoring": 176,
+  "pilots_total": 289,
+  "points_total": 527,
+  "results_csv_sha256": "897f93ee10aba338815ab276c3906c0efe403eae3c350b4570355b8bcb1f8ed6",
   "season": "Winter 2026/27",
   "season_end": "2027-03-01",
   "season_start": "2026-12-01",
-  "starts_total": 413,
+  "starts_total": 505,
   "validation": {
     "all_passed": true,
     "checks": [

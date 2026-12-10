@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860563,2026-12-08,C32,Challenge,QF,Limetrout,3116970,Cachorrowo,2720911,2,1,Esper Blink,Ruby Storm
+12860563,2026-12-08,C32,Challenge,QF,reidq7,3155916,nahuel10,1942357,2,1,Amulet Titan,Azorius Control
+12860563,2026-12-08,C32,Challenge,QF,rastaf,254536,hugofreitas1,1997683,2,0,Boros Energy,Ruby Storm
+12860563,2026-12-08,C32,Challenge,QF,MeninooNey,3263693,SuperCow12653,2064081,2,1,Living End,Orzhov Midrange
+12860563,2026-12-08,C32,Challenge,SF,rastaf,254536,reidq7,3155916,2,0,Boros Energy,Amulet Titan
+12860563,2026-12-08,C32,Challenge,SF,MeninooNey,3263693,Limetrout,3116970,2,0,Living End,Esper Blink
+12860563,2026-12-08,C32,Challenge,F,MeninooNey,3263693,rastaf,254536,2,0,Living End,Boros Energy

@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860557,2026-12-08,C16,Challenge,QF,albert62,1574579,TrueHero,2569009,2,0,Esper Blink,Esper Midrange
+12860557,2026-12-08,C16,Challenge,QF,Cachorrowo,2720911,caronte1991,2265267,2,1,Ruby Storm,Prowess
+12860557,2026-12-08,C16,Challenge,QF,yolad,3342362,ratabruta,2693418,2,0,Prowess,Boros Energy
+12860557,2026-12-08,C16,Challenge,QF,GWT,3544040,oskiyaa,1111702,2,1,Azorius Control,Prowess
+12860557,2026-12-08,C16,Challenge,SF,GWT,3544040,Cachorrowo,2720911,2,0,Azorius Control,Ruby Storm
+12860557,2026-12-08,C16,Challenge,SF,yolad,3342362,albert62,1574579,2,0,Prowess,Esper Blink
+12860557,2026-12-08,C16,Challenge,F,yolad,3342362,GWT,3544040,2,0,Prowess,Azorius Control
