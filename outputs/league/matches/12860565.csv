@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860565,2026-12-09,C32,Challenge,QF,nahuel10,1942357,Cachorrowo,2720911,2,1,Azorius Control,Ruby Storm
+12860565,2026-12-09,C32,Challenge,QF,jessy_samek,922706,storti,3073424,2,0,Affinity,Dimir Midrange
+12860565,2026-12-09,C32,Challenge,QF,musasabi,1210536,crazythursday,3116151,2,0,RG,Amulet Titan
+12860565,2026-12-09,C32,Challenge,QF,Porks,2796105,HouseOfManaMTG,2669359,2,0,Eldrazi Tron,Eldrazi Tron
+12860565,2026-12-09,C32,Challenge,SF,jessy_samek,922706,nahuel10,1942357,2,0,Affinity,Azorius Control
+12860565,2026-12-09,C32,Challenge,SF,musasabi,1210536,Porks,2796105,2,1,RG,Eldrazi Tron
+12860565,2026-12-09,C32,Challenge,F,musasabi,1210536,jessy_samek,922706,2,0,RG,Affinity

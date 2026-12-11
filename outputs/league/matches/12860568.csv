@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12860568,2026-12-09,C32,Challenge,QF,Sarlanga,643454,ziofrancone,2676196,2,0,Boros Energy,Esper Blink
+12860568,2026-12-09,C32,Challenge,QF,bcs8995,1824707,HolaChico,3485421,2,1,WURG,Prowess
+12860568,2026-12-09,C32,Challenge,QF,hermanomlg,2274936,nahuel10,1942357,2,1,Boros Energy,Azorius Control
+12860568,2026-12-09,C32,Challenge,QF,Craigpuncher,3511452,klien7,2564773,2,0,Mono-Black Midrange,Goryo's Vengeance
+12860568,2026-12-09,C32,Challenge,SF,bcs8995,1824707,Sarlanga,643454,2,1,WURG,Boros Energy
+12860568,2026-12-09,C32,Challenge,SF,Craigpuncher,3511452,hermanomlg,2274936,2,1,Mono-Black Midrange,Boros Energy
+12860568,2026-12-09,C32,Challenge,F,bcs8995,1824707,Craigpuncher,3511452,2,1,WURG,Mono-Black Midrange
