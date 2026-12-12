@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861730,2026-12-10,C32,Challenge,QF,Mistakenn,2129541,Matts,2631782,2,1,Amulet Titan,Affinity
+12861730,2026-12-10,C32,Challenge,QF,Fransadness,3143623,HolaChico,3485421,2,1,Boros Energy,Prowess
+12861730,2026-12-10,C32,Challenge,QF,hellisreal,3551942,maximusdee,1805036,2,0,4c Thud,Prowess
+12861730,2026-12-10,C32,Challenge,QF,sokos13,486439,MeninoNey,2903591,2,1,Esper Blink,Living End
+12861730,2026-12-10,C32,Challenge,SF,Mistakenn,2129541,sokos13,486439,2,1,Amulet Titan,Esper Blink
+12861730,2026-12-10,C32,Challenge,SF,hellisreal,3551942,Fransadness,3143623,2,1,4c Thud,Boros Energy
+12861730,2026-12-10,C32,Challenge,F,hellisreal,3551942,Mistakenn,2129541,2,0,4c Thud,Amulet Titan
