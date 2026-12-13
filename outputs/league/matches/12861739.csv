@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861739,2026-12-11,C32,Challenge,QF,Dark_Shine,3464807,Danielpena397,2768684,2,0,Boros Energy,Prowess
+12861739,2026-12-11,C32,Challenge,QF,_BigMom_,3588316,celobee,1063354,2,0,Azorius Control,Boros Energy
+12861739,2026-12-11,C32,Challenge,QF,RespectTheCat,2788118,_Holzi_,438434,2,0,Esper Blink,Boros Energy
+12861739,2026-12-11,C32,Challenge,QF,bcs8995,1824707,AgentLion09,3086481,2,0,WURG,Prowess
+12861739,2026-12-11,C32,Challenge,SF,RespectTheCat,2788118,bcs8995,1824707,2,1,Esper Blink,WURG
+12861739,2026-12-11,C32,Challenge,SF,Dark_Shine,3464807,_BigMom_,3588316,2,1,Boros Energy,Azorius Control
+12861739,2026-12-11,C32,Challenge,F,RespectTheCat,2788118,Dark_Shine,3464807,2,0,Esper Blink,Boros Energy
