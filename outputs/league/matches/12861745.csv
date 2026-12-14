@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861745,2026-12-12,C16,Challenge,QF,Azzay0,1699326,WhiteNinja,3555118,2,0,Affinity,Indomitable Creativity
+12861745,2026-12-12,C16,Challenge,QF,Venom01,3535587,Lager_in_the_Wild,1296341,2,1,Grixis Midrange,Merfolk
+12861745,2026-12-12,C16,Challenge,QF,sioutis_kk,3499660,Suechtler,962368,2,1,Affinity,Prowess
+12861745,2026-12-12,C16,Challenge,QF,GigaChadSigmaMale,3085636,bubblywubblytubbler,3298193,2,0,Azorius Control,Grixis Reanimator
+12861745,2026-12-12,C16,Challenge,SF,sioutis_kk,3499660,Venom01,3535587,2,1,Affinity,Grixis Midrange
+12861745,2026-12-12,C16,Challenge,SF,Azzay0,1699326,GigaChadSigmaMale,3085636,2,0,Affinity,Azorius Control
+12861745,2026-12-12,C16,Challenge,F,Azzay0,1699326,sioutis_kk,3499660,2,1,Affinity,Affinity

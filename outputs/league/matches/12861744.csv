@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861744,2026-12-12,C32,Challenge,QF,reidq7,3155916,Odin2015,3306092,2,0,Amulet Titan,Eldrazi Tron
+12861744,2026-12-12,C32,Challenge,QF,MeninooNey,3263693,Evariel,2709546,2,0,Living End,Goryo's Vengeance
+12861744,2026-12-12,C32,Challenge,QF,caquaa,221272,Jumba,2618500,2,0,Boros Energy,Eldrazi Tron
+12861744,2026-12-12,C32,Challenge,QF,Tuzlo,3141372,nahuel10,1942357,2,0,Boros Energy,Azorius Control
+12861744,2026-12-12,C32,Challenge,SF,Tuzlo,3141372,caquaa,221272,2,0,Boros Energy,Boros Energy
+12861744,2026-12-12,C32,Challenge,SF,MeninooNey,3263693,reidq7,3155916,2,1,Living End,Amulet Titan
+12861744,2026-12-12,C32,Challenge,F,MeninooNey,3263693,Tuzlo,3141372,2,0,Living End,Boros Energy

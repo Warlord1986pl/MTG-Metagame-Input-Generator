@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861749,2026-12-12,C32,Challenge,QF,_BigMom_,3588316,Nougatygoodness,3486956,2,0,Azorius Control,Boros Energy
+12861749,2026-12-12,C32,Challenge,QF,VitorCarvalho01,3295882,Odin2015,3306092,2,1,Amulet Titan,Eldrazi Tron
+12861749,2026-12-12,C32,Challenge,QF,Craig_Long123,3364560,Zoob5555,2114447,2,1,Mono-Black Midrange,Dimir Midrange
+12861749,2026-12-12,C32,Challenge,QF,ETBJezus,3040474,nahuel10,1942357,2,0,Dimir Midrange,Azorius Control
+12861749,2026-12-12,C32,Challenge,SF,Craig_Long123,3364560,_BigMom_,3588316,2,0,Mono-Black Midrange,Azorius Control
+12861749,2026-12-12,C32,Challenge,SF,VitorCarvalho01,3295882,ETBJezus,3040474,2,0,Amulet Titan,Dimir Midrange
+12861749,2026-12-12,C32,Challenge,F,VitorCarvalho01,3295882,Craig_Long123,3364560,2,1,Amulet Titan,Mono-Black Midrange
