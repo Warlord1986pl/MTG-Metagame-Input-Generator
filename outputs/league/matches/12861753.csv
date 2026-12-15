@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861753,2026-12-13,C32,Challenge,QF,ETBJezus,3040474,caquaa,221272,2,1,Dimir Midrange,Boros Energy
+12861753,2026-12-13,C32,Challenge,QF,Redman1034,3363119,nahuel10,1942357,2,1,Goryo's Vengeance,Azorius Control
+12861753,2026-12-13,C32,Challenge,QF,bugzbugs,3486773,yolad,3342362,2,1,Belcher,Grixis Reanimator
+12861753,2026-12-13,C32,Challenge,QF,E90_DeliveryBoy,3122660,katuo079595,1937688,2,1,Belcher,4c Control
+12861753,2026-12-13,C32,Challenge,SF,ETBJezus,3040474,bugzbugs,3486773,2,1,Dimir Midrange,Belcher
+12861753,2026-12-13,C32,Challenge,SF,Redman1034,3363119,E90_DeliveryBoy,3122660,2,0,Goryo's Vengeance,Belcher
+12861753,2026-12-13,C32,Challenge,F,Redman1034,3363119,ETBJezus,3040474,2,1,Goryo's Vengeance,Dimir Midrange

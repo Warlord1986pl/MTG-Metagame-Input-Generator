@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861758,2026-12-13,C32,Challenge,QF,Rudokant,2685092,Manuel_Danninger,2628981,2,0,Through the Breach,Goryo's Vengeance
+12861758,2026-12-13,C32,Challenge,QF,LegacyGrinder,2604603,Taddy_99,3412001,2,1,Eldrazi Tron,Lantern
+12861758,2026-12-13,C32,Challenge,QF,_Elfkid_,2675769,St1ffler,3488068,2,0,Eldrazi Tron,Dimir Midrange
+12861758,2026-12-13,C32,Challenge,QF,manohito,2908947,axelino,3205639,2,1,UBR,Amulet Titan
+12861758,2026-12-13,C32,Challenge,SF,_Elfkid_,2675769,Rudokant,2685092,2,1,Eldrazi Tron,Through the Breach
+12861758,2026-12-13,C32,Challenge,SF,LegacyGrinder,2604603,manohito,2908947,2,1,Eldrazi Tron,UBR
+12861758,2026-12-13,C32,Challenge,F,LegacyGrinder,2604603,_Elfkid_,2675769,2,1,Eldrazi Tron,Eldrazi Tron
