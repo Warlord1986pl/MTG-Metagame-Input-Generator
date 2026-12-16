@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861768,2026-12-14,C32,Challenge,QF,O_danielakos,1017550,peter780108,1742159,2,1,Prowess,Dimir Midrange
+12861768,2026-12-14,C32,Challenge,QF,kanister,1205292,nahuel10,1942357,2,1,Amulet Titan,Azorius Control
+12861768,2026-12-14,C32,Challenge,QF,Rvng,649380,hugofreitas1,1997683,2,0,Goryo's Vengeance,Ruby Storm
+12861768,2026-12-14,C32,Challenge,QF,makaaaa,3154401,duke12,6062,2,0,Affinity,Goryo's Vengeance
+12861768,2026-12-14,C32,Challenge,SF,Rvng,649380,O_danielakos,1017550,2,1,Goryo's Vengeance,Prowess
+12861768,2026-12-14,C32,Challenge,SF,kanister,1205292,makaaaa,3154401,2,0,Amulet Titan,Affinity
+12861768,2026-12-14,C32,Challenge,F,Rvng,649380,kanister,1205292,2,1,Goryo's Vengeance,Amulet Titan

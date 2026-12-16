@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861766,2026-12-14,C32,Challenge,QF,yama33,1758149,Clamavus,2801542,2,0,Affinity,Living End
+12861766,2026-12-14,C32,Challenge,QF,solaec0501,1773910,ChuChuMTFKR,2886707,2,0,Affinity,Boros Energy
+12861766,2026-12-14,C32,Challenge,QF,SuperCow12653,2064081,Kollslaw,3311758,2,0,Dimir Midrange,Goryo's Vengeance
+12861766,2026-12-14,C32,Challenge,QF,_Stream,1540808,jakobpablo,2856109,2,1,Boros Energy,Prowess
+12861766,2026-12-14,C32,Challenge,SF,yama33,1758149,solaec0501,1773910,2,1,Affinity,Affinity
+12861766,2026-12-14,C32,Challenge,SF,SuperCow12653,2064081,_Stream,1540808,2,1,Dimir Midrange,Boros Energy
+12861766,2026-12-14,C32,Challenge,F,SuperCow12653,2064081,yama33,1758149,2,1,Dimir Midrange,Affinity

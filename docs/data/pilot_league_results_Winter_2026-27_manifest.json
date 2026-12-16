@@ -48,10 +48,24 @@
       "IngestedAt": "2026-12-10T00:18:55Z",
       "WindowClose": "2026-12-09",
       "WindowStart": "2026-12-02"
+    },
+    {
+      "EventDate": "2026-12-14",
+      "EventID": "12861766",
+      "IngestedAt": "2026-12-16T00:17:30Z",
+      "WindowClose": "2026-12-16",
+      "WindowStart": "2026-12-09"
+    },
+    {
+      "EventDate": "2026-12-14",
+      "EventID": "12861768",
+      "IngestedAt": "2026-12-16T00:17:30Z",
+      "WindowClose": "2026-12-16",
+      "WindowStart": "2026-12-09"
     }
   ],
-  "RankChangeAnchor": "2026-12-14",
-  "as_of": "2026-12-15",
+  "RankChangeAnchor": "2026-12-15",
+  "as_of": "2026-12-16",
   "events": [
     {
       "date": "2026-12-01",
@@ -202,20 +216,32 @@
       "event_id": "12861758",
       "rows": 32,
       "type": "challenge"
+    },
+    {
+      "date": "2026-12-14",
+      "event_id": "12861766",
+      "rows": 32,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-14",
+      "event_id": "12861768",
+      "rows": 32,
+      "type": "challenge"
     }
   ],
-  "events_challenge": 24,
+  "events_challenge": 26,
   "events_premier": 1,
-  "events_total": 25,
-  "generated_at": "2026-12-15T01:17:33Z",
-  "pilots_scoring": 216,
-  "pilots_total": 360,
-  "points_total": 806,
-  "results_csv_sha256": "ddb336c078c8361d986fc4c7960a079f3a14d5cab7656c20244a33450e9cfb62",
+  "events_total": 27,
+  "generated_at": "2026-12-16T00:17:52Z",
+  "pilots_scoring": 227,
+  "pilots_total": 374,
+  "points_total": 868,
+  "results_csv_sha256": "2fd7103ff620b86941021d0142f4e996ec985a951746c845691fe8ca1309caef",
   "season": "Winter 2026/27",
   "season_end": "2027-03-01",
   "season_start": "2026-12-01",
-  "starts_total": 785,
+  "starts_total": 849,
   "validation": {
     "all_passed": true,
     "checks": [
