@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861775,2026-12-15,C16,Challenge,QF,GWT,3544040,MynameisSylar,529976,2,0,Azorius Control,Neobrand
+12861775,2026-12-15,C16,Challenge,QF,fradev1988,1838473,Giovane_Lupo,3042765,2,1,Living End,Esper Blink
+12861775,2026-12-15,C16,Challenge,QF,manohito,2908947,axelino,3205639,1,0,Rakdos Midrange,Amulet Titan
+12861775,2026-12-15,C16,Challenge,QF,kattsu,3405528,JPA93,1181017,2,0,Rakdos Midrange,Prowess
+12861775,2026-12-15,C16,Challenge,SF,manohito,2908947,GWT,3544040,2,1,Rakdos Midrange,Azorius Control
+12861775,2026-12-15,C16,Challenge,SF,fradev1988,1838473,kattsu,3405528,2,0,Living End,Rakdos Midrange
+12861775,2026-12-15,C16,Challenge,F,manohito,2908947,fradev1988,1838473,2,0,Rakdos Midrange,Living End

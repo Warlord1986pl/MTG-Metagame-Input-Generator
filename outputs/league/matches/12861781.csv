@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861781,2026-12-15,C32,Challenge,QF,MTGPacks,2467239,ChuChuMTFKR,2886707,2,0,G,Boros Energy
+12861781,2026-12-15,C32,Challenge,QF,stefansson30952,3405508,cs2376jr,3436229,2,1,Land Destruction,Affinity
+12861781,2026-12-15,C32,Challenge,QF,Cachorrowo,2720911,Rvng,649380,2,0,Ruby Storm,Goryo's Vengeance
+12861781,2026-12-15,C32,Challenge,QF,hugofreitas1,1997683,EpicWalrus,2287212,2,1,Ruby Storm,Orzhov Midrange
+12861781,2026-12-15,C32,Challenge,SF,hugofreitas1,1997683,MTGPacks,2467239,2,1,Ruby Storm,G
+12861781,2026-12-15,C32,Challenge,SF,Cachorrowo,2720911,stefansson30952,3405508,2,0,Ruby Storm,Land Destruction
+12861781,2026-12-15,C32,Challenge,F,hugofreitas1,1997683,Cachorrowo,2720911,2,0,Ruby Storm,Ruby Storm
