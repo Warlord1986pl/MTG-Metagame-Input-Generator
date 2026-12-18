@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12861784,2026-12-16,C32,Challenge,QF,nahuel10,1942357,HolaChico,3485421,2,0,Azorius Control,Prowess
+12861784,2026-12-16,C32,Challenge,QF,GigaChadSigmaMale,3085636,peter780108,1742159,2,1,Azorius Control,Goryo's Vengeance
+12861784,2026-12-16,C32,Challenge,QF,Gavin5499,1109237,Clamavus,2801542,2,0,Boros Energy,Living End
+12861784,2026-12-16,C32,Challenge,QF,quinniac,2261440,jessy_samek,922706,2,0,Boros Burn,Prowess
+12861784,2026-12-16,C32,Challenge,SF,quinniac,2261440,GigaChadSigmaMale,3085636,2,0,Boros Burn,Azorius Control
+12861784,2026-12-16,C32,Challenge,SF,Gavin5499,1109237,nahuel10,1942357,2,0,Boros Energy,Azorius Control
+12861784,2026-12-16,C32,Challenge,F,Gavin5499,1109237,quinniac,2261440,2,0,Boros Energy,Boros Burn
