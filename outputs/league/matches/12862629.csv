@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862629,2026-12-17,C32,Challenge,QF,yPrincipe,2636883,JPA93,1181017,2,1,Amulet Titan,Grixis Reanimator
+12862629,2026-12-17,C32,Challenge,QF,jtl005,2450553,_Falcon_,2498069,2,1,Dimir Midrange,Dimir Midrange
+12862629,2026-12-17,C32,Challenge,QF,novaschin22,2838825,Odin2015,3306092,2,1,Boros Energy,Eldrazi Tron
+12862629,2026-12-17,C32,Challenge,QF,rastaf,254536,Sorathrix,2705240,2,1,Boros Energy,Boros Energy
+12862629,2026-12-17,C32,Challenge,SF,yPrincipe,2636883,rastaf,254536,2,0,Amulet Titan,Boros Energy
+12862629,2026-12-17,C32,Challenge,SF,jtl005,2450553,novaschin22,2838825,2,1,Dimir Midrange,Boros Energy
+12862629,2026-12-17,C32,Challenge,F,jtl005,2450553,yPrincipe,2636883,2,1,Dimir Midrange,Amulet Titan
