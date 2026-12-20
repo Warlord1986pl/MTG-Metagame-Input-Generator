@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862638,2026-12-18,C32,Challenge,QF,JhonnySeJugar,3185788,hellisreal,3551942,2,0,Grixis Reanimator,4c Thud
+12862638,2026-12-18,C32,Challenge,QF,izzy-wilde,3234381,fazparte,3106246,2,0,Amulet Titan,Boros Energy
+12862638,2026-12-18,C32,Challenge,QF,aspiringspike,1042649,Scorpion100,2872570,2,1,Abzan Blink,Boros Energy
+12862638,2026-12-18,C32,Challenge,QF,Nuserdog,2702142,Gerardo94,2077747,2,0,Ruby Storm,Azorius Control
+12862638,2026-12-18,C32,Challenge,SF,aspiringspike,1042649,izzy-wilde,3234381,2,1,Abzan Blink,Amulet Titan
+12862638,2026-12-18,C32,Challenge,SF,Nuserdog,2702142,JhonnySeJugar,3185788,2,0,Ruby Storm,Grixis Reanimator
+12862638,2026-12-18,C32,Challenge,F,Nuserdog,2702142,aspiringspike,1042649,2,1,Ruby Storm,Abzan Blink
