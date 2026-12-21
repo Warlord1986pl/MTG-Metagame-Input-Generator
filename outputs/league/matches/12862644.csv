@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862644,2026-12-19,C16,Challenge,QF,kattsu,3405528,Kihara_Works,2278761,2,0,Grixis Reanimator,Affinity
+12862644,2026-12-19,C16,Challenge,QF,Boucha,844369,Force-Of-Will,2712776,1,0,Amulet Titan,Dimir Midrange
+12862644,2026-12-19,C16,Challenge,QF,bugzbugs,3486773,unagieel,815932,2,0,Belcher,Ruby Storm
+12862644,2026-12-19,C16,Challenge,QF,jessy_samek,922706,Taddy_99,3412001,2,1,Affinity,Lantern
+12862644,2026-12-19,C16,Challenge,SF,jessy_samek,922706,kattsu,3405528,2,1,Affinity,Grixis Reanimator
+12862644,2026-12-19,C16,Challenge,SF,bugzbugs,3486773,Boucha,844369,2,1,Belcher,Amulet Titan
+12862644,2026-12-19,C16,Challenge,F,jessy_samek,922706,bugzbugs,3486773,2,0,Affinity,Belcher

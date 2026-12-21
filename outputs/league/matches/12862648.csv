@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862648,2026-12-19,C32,Challenge,QF,Matts,2631782,MeninoNey,2903591,2,1,Prowess,Living End
+12862648,2026-12-19,C32,Challenge,QF,NickBolas90,2921975,flamedragons2,481720,2,1,Yawgmoth,Dimir Midrange
+12862648,2026-12-19,C32,Challenge,QF,Bakjez0ut,3408146,blastoids,667393,2,0,Living End,R
+12862648,2026-12-19,C32,Challenge,QF,_Logic_,2164854,Kako_Ferrer,3466908,2,1,Sam Combo,Rakdos Midrange
+12862648,2026-12-19,C32,Challenge,SF,NickBolas90,2921975,_Logic_,2164854,2,1,Yawgmoth,Sam Combo
+12862648,2026-12-19,C32,Challenge,SF,Matts,2631782,Bakjez0ut,3408146,2,0,Prowess,Living End
+12862648,2026-12-19,C32,Challenge,F,NickBolas90,2921975,Matts,2631782,2,0,Yawgmoth,Prowess
