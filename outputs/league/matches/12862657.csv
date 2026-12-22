@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862657,2026-12-20,C32,Challenge,QF,novaschin22,2838825,axelino,3205639,2,1,Boros Energy,Amulet Titan
+12862657,2026-12-20,C32,Challenge,QF,Taddy_99,3412001,Tinker147,3179421,2,1,Lantern,Affinity
+12862657,2026-12-20,C32,Challenge,QF,AlexanderRosdahl,1635278,jvidarte,2651868,2,0,Mardu Energy,Boros Energy
+12862657,2026-12-20,C32,Challenge,QF,DemianDesposito10,2747375,DylanGregory,2266067,2,0,Boros Energy,Prowess
+12862657,2026-12-20,C32,Challenge,SF,novaschin22,2838825,Taddy_99,3412001,2,1,Boros Energy,Lantern
+12862657,2026-12-20,C32,Challenge,SF,DemianDesposito10,2747375,AlexanderRosdahl,1635278,2,0,Boros Energy,Mardu Energy
+12862657,2026-12-20,C32,Challenge,F,DemianDesposito10,2747375,novaschin22,2838825,2,0,Boros Energy,Boros Energy

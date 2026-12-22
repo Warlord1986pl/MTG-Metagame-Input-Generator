@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862652,2026-12-20,C32,Challenge,QF,Selfeisek,2042214,CarlosZ,194753,2,1,Mono-Black Midrange,Dimir Midrange
+12862652,2026-12-20,C32,Challenge,QF,Lord_Beerus,1952846,Venom01,3535587,2,0,Living End,Boros Energy
+12862652,2026-12-20,C32,Challenge,QF,Arcbound_Papi,2137107,qbturtle15,550525,2,0,Affinity,Prowess
+12862652,2026-12-20,C32,Challenge,QF,peter780108,1742159,Xsper,3056706,2,1,Goryo's Vengeance,Prowess
+12862652,2026-12-20,C32,Challenge,SF,Lord_Beerus,1952846,peter780108,1742159,2,0,Living End,Goryo's Vengeance
+12862652,2026-12-20,C32,Challenge,SF,Arcbound_Papi,2137107,Selfeisek,2042214,2,0,Affinity,Mono-Black Midrange
+12862652,2026-12-20,C32,Challenge,F,Lord_Beerus,1952846,Arcbound_Papi,2137107,2,0,Living End,Affinity
