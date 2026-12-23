@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862665,2026-12-21,C32,Challenge,QF,_Stream,1540808,jessy_samek,922706,2,0,Boros Energy,Dimir Midrange
+12862665,2026-12-21,C32,Challenge,QF,Odin2015,3306092,RNicoF,2753736,2,0,Eldrazi Tron,Neobrand
+12862665,2026-12-21,C32,Challenge,QF,internetsurfer09,803177,_Shikamaru_,3332226,2,0,Mono-White Midrange,Living End
+12862665,2026-12-21,C32,Challenge,QF,jayrod115,2760324,ShadowTitan1,2130633,2,0,Boros Energy,The Rock
+12862665,2026-12-21,C32,Challenge,SF,Odin2015,3306092,jayrod115,2760324,2,1,Eldrazi Tron,Boros Energy
+12862665,2026-12-21,C32,Challenge,SF,_Stream,1540808,internetsurfer09,803177,2,1,Boros Energy,Mono-White Midrange
+12862665,2026-12-21,C32,Challenge,F,Odin2015,3306092,_Stream,1540808,2,0,Eldrazi Tron,Boros Energy

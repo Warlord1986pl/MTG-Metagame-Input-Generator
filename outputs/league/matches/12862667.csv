@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862667,2026-12-21,C32,Challenge,QF,Smallforest,2651001,jtl005,2450553,2,0,Affinity,Dimir Midrange
+12862667,2026-12-21,C32,Challenge,QF,AguiarEdijo,3359229,Rvng,649380,2,1,Prowess,Goryo's Vengeance
+12862667,2026-12-21,C32,Challenge,QF,HolaChico,3485421,FrankHolmquist,2472358,2,0,Prowess,Boros Energy
+12862667,2026-12-21,C32,Challenge,QF,_EzMud1,1820029,Mindartis,3248790,2,0,Jeskai Energy,Amulet Titan
+12862667,2026-12-21,C32,Challenge,SF,HolaChico,3485421,AguiarEdijo,3359229,2,0,Prowess,Prowess
+12862667,2026-12-21,C32,Challenge,SF,Smallforest,2651001,_EzMud1,1820029,2,0,Affinity,Jeskai Energy
+12862667,2026-12-21,C32,Challenge,F,Smallforest,2651001,HolaChico,3485421,2,0,Affinity,Prowess
