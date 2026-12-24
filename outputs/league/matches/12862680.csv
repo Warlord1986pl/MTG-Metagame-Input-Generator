@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862680,2026-12-22,C32,Challenge,QF,hugofreitas1,1997683,BENTO_,3458153,2,1,Ruby Storm,Neobrand
+12862680,2026-12-22,C32,Challenge,QF,ETBJezus,3040474,Xsper,3056706,2,0,Dimir Midrange,Prowess
+12862680,2026-12-22,C32,Challenge,QF,nahuel10,1942357,MeninoNey,2903591,2,1,Azorius Control,Living End
+12862680,2026-12-22,C32,Challenge,QF,musasabi,1210536,Mistakenn,2129541,2,0,Yawgmoth,Amulet Titan
+12862680,2026-12-22,C32,Challenge,SF,ETBJezus,3040474,nahuel10,1942357,2,1,Dimir Midrange,Azorius Control
+12862680,2026-12-22,C32,Challenge,SF,musasabi,1210536,hugofreitas1,1997683,2,1,Yawgmoth,Ruby Storm
+12862680,2026-12-22,C32,Challenge,F,musasabi,1210536,ETBJezus,3040474,2,0,Yawgmoth,Dimir Midrange

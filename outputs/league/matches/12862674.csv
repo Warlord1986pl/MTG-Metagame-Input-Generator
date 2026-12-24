@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862674,2026-12-22,C16,Challenge,QF,_Falcon_,2498069,nahuel10,1942357,2,0,Dimir Midrange,Azorius Control
+12862674,2026-12-22,C16,Challenge,QF,thodoris17,2119308,DemianDesposito10,2747375,2,0,Boros Energy,Boros Energy
+12862674,2026-12-22,C16,Challenge,QF,MAFS,2121091,yolad,3342362,2,1,Esper Blink,Esper Midrange
+12862674,2026-12-22,C16,Challenge,QF,GWT,3544040,Selfeisek,2042214,2,1,Azorius Control,Mono-Black Midrange
+12862674,2026-12-22,C16,Challenge,SF,_Falcon_,2498069,thodoris17,2119308,2,0,Dimir Midrange,Boros Energy
+12862674,2026-12-22,C16,Challenge,SF,GWT,3544040,MAFS,2121091,2,0,Azorius Control,Esper Blink
+12862674,2026-12-22,C16,Challenge,F,_Falcon_,2498069,GWT,3544040,2,1,Dimir Midrange,Azorius Control

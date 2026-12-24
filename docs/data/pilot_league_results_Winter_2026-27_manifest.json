@@ -90,10 +90,31 @@
       "IngestedAt": "2026-12-23T01:17:05Z",
       "WindowClose": "2026-12-23",
       "WindowStart": "2026-12-16"
+    },
+    {
+      "EventDate": "2026-12-22",
+      "EventID": "12862673",
+      "IngestedAt": "2026-12-24T03:17:07Z",
+      "WindowClose": "2026-12-23",
+      "WindowStart": "2026-12-16"
+    },
+    {
+      "EventDate": "2026-12-22",
+      "EventID": "12862674",
+      "IngestedAt": "2026-12-24T03:17:07Z",
+      "WindowClose": "2026-12-23",
+      "WindowStart": "2026-12-16"
+    },
+    {
+      "EventDate": "2026-12-22",
+      "EventID": "12862680",
+      "IngestedAt": "2026-12-24T03:17:07Z",
+      "WindowClose": "2026-12-23",
+      "WindowStart": "2026-12-16"
     }
   ],
-  "RankChangeAnchor": "2026-12-22",
-  "as_of": "2026-12-23",
+  "RankChangeAnchor": "2026-12-23",
+  "as_of": "2026-12-24",
   "events": [
     {
       "date": "2026-12-01",
@@ -322,20 +343,38 @@
       "event_id": "12862667",
       "rows": 32,
       "type": "challenge"
+    },
+    {
+      "date": "2026-12-22",
+      "event_id": "12862673",
+      "rows": 32,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-22",
+      "event_id": "12862674",
+      "rows": 24,
+      "type": "challenge"
+    },
+    {
+      "date": "2026-12-22",
+      "event_id": "12862680",
+      "rows": 32,
+      "type": "challenge"
     }
   ],
-  "events_challenge": 37,
+  "events_challenge": 40,
   "events_premier": 1,
-  "events_total": 38,
-  "generated_at": "2026-12-23T01:17:32Z",
-  "pilots_scoring": 282,
-  "pilots_total": 454,
-  "points_total": 1209,
-  "results_csv_sha256": "3f5a4d2a8665aff3b41e044319f44440782fcf7e73033f0b905ee88afea72082",
+  "events_total": 41,
+  "generated_at": "2026-12-24T03:17:35Z",
+  "pilots_scoring": 293,
+  "pilots_total": 468,
+  "points_total": 1302,
+  "results_csv_sha256": "d2e1aee3b0590cecb344bb6d159809f1ab9315bb5a172000b811514947ff8dfb",
   "season": "Winter 2026/27",
   "season_end": "2027-03-01",
   "season_start": "2026-12-01",
-  "starts_total": 1194,
+  "starts_total": 1282,
   "validation": {
     "all_passed": true,
     "checks": [
