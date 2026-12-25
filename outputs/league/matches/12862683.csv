@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12862683,2026-12-23,C32,Challenge,QF,Venom01,3535587,caquaa,221272,2,1,Prowess,Boros Energy
+12862683,2026-12-23,C32,Challenge,QF,Tetsubou,1700365,soggymeatball,2127900,2,0,Domain Zoo,Dimir Midrange
+12862683,2026-12-23,C32,Challenge,QF,MeninoNey,2903591,Cachorrowo,2720911,2,0,Living End,Ruby Storm
+12862683,2026-12-23,C32,Challenge,QF,gazmon48,1636994,Tasigurr,2830441,2,0,Eldrazi Tron,Belcher
+12862683,2026-12-23,C32,Challenge,SF,gazmon48,1636994,MeninoNey,2903591,2,1,Eldrazi Tron,Living End
+12862683,2026-12-23,C32,Challenge,SF,Venom01,3535587,Tetsubou,1700365,2,1,Prowess,Domain Zoo
+12862683,2026-12-23,C32,Challenge,F,Venom01,3535587,gazmon48,1636994,2,0,Prowess,Eldrazi Tron
