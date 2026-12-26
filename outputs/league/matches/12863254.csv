@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863254,2026-12-24,C32,Challenge,QF,Mikol_,3193398,bugzbugs,3486773,2,1,Land Destruction,Belcher
+12863254,2026-12-24,C32,Challenge,QF,elvin7,659635,katuo079595,1937688,2,0,G,Lantern
+12863254,2026-12-24,C32,Challenge,QF,CHILLEDADED,1352382,_EzMud1,1820029,2,1,Prowess,Jeskai Energy
+12863254,2026-12-24,C32,Challenge,QF,MeninoNey,2903591,Craig_Long123,3364560,2,0,Living End,Rakdos Midrange
+12863254,2026-12-24,C32,Challenge,SF,MeninoNey,2903591,CHILLEDADED,1352382,2,0,Living End,Prowess
+12863254,2026-12-24,C32,Challenge,SF,elvin7,659635,Mikol_,3193398,2,0,G,Land Destruction
+12863254,2026-12-24,C32,Challenge,F,elvin7,659635,MeninoNey,2903591,2,0,G,Living End
