@@ -18,7 +18,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -164,7 +164,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 216,
+      "rank": 222,
       "results": [
         {
           "counted": true,
@@ -281,7 +281,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 103,
+      "rank": 106,
       "results": [
         {
           "counted": true,
@@ -335,7 +335,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 253,
+      "rank": 261,
       "results": [
         {
           "counted": true,
@@ -376,7 +376,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -401,10 +401,10 @@
     },
     "id:1049119": {
       "bracketMatches": [],
-      "countedResults": 1,
+      "countedResults": 2,
       "counts": {
-        "distinctDecks": 1,
-        "starts": 1,
+        "distinctDecks": 2,
+        "starts": 2,
         "top16": 0,
         "top2": 0,
         "top4": 0,
@@ -417,8 +417,21 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 338,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Esper Blink",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 29,
+          "gwp": 0.45455,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-05",
@@ -434,7 +447,7 @@
         }
       ],
       "seasonScore": 0,
-      "tied": true,
+      "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
       "weeklyWinsProvisional": 0,
@@ -458,7 +471,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -499,7 +512,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 318,
+      "rank": 324,
       "results": [
         {
           "counted": true,
@@ -553,7 +566,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -594,7 +607,7 @@
       "points": 2,
       "premierPoints": 2,
       "priorNames": [],
-      "rank": 218,
+      "rank": 224,
       "results": [
         {
           "counted": true,
@@ -648,7 +661,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 195,
+      "rank": 200,
       "results": [
         {
           "counted": true,
@@ -702,7 +715,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 310,
+      "rank": 316,
       "results": [
         {
           "counted": true,
@@ -909,7 +922,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 201,
+      "rank": 206,
       "results": [
         {
           "counted": true,
@@ -963,7 +976,7 @@
       "points": 2,
       "premierPoints": 2,
       "priorNames": [],
-      "rank": 217,
+      "rank": 223,
       "results": [
         {
           "counted": true,
@@ -1004,7 +1017,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -1045,7 +1058,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -1086,7 +1099,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 332,
+      "rank": 337,
       "results": [
         {
           "counted": true,
@@ -1140,7 +1153,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -1181,7 +1194,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -1206,11 +1219,11 @@
     },
     "id:1163110": {
       "bracketMatches": [],
-      "countedResults": 2,
+      "countedResults": 3,
       "counts": {
-        "distinctDecks": 2,
-        "starts": 2,
-        "top16": 0,
+        "distinctDecks": 3,
+        "starts": 3,
+        "top16": 1,
         "top2": 0,
         "top4": 0,
         "top8": 0,
@@ -1219,11 +1232,24 @@
       "id": "id:1163110",
       "loginId": "1163110",
       "name": "Antarctica",
-      "points": 0,
+      "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 315,
+      "rank": 301,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Grixis Reanimator",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 16,
+          "gwp": 0.53333,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -1251,7 +1277,7 @@
           "tier": "C16"
         }
       ],
-      "seasonScore": 0,
+      "seasonScore": 1,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -1342,7 +1368,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -1497,6 +1523,30 @@
     "id:1181017": {
       "bracketMatches": [
         {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Azorius Control",
+          "opponentId": "id:1942357",
+          "opponentName": "nahuel10",
+          "pilotDeck": "Neobrand",
+          "result": "W",
+          "round": "QF",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Grixis Reanimator",
+          "opponentId": "id:1640909",
+          "opponentName": "FranMtg",
+          "pilotDeck": "Neobrand",
+          "result": "L",
+          "round": "SF",
+          "tier": "C32"
+        },
+        {
           "date": "2026-12-17",
           "event": "Modern Challenge 32",
           "eventId": "12862629",
@@ -1569,24 +1619,37 @@
           "tier": "C16"
         }
       ],
-      "countedResults": 9,
+      "countedResults": 10,
       "counts": {
         "distinctDecks": 3,
-        "starts": 9,
-        "top16": 7,
+        "starts": 10,
+        "top16": 8,
         "top2": 1,
-        "top4": 1,
-        "top8": 4,
+        "top4": 2,
+        "top8": 5,
         "wins": 0
       },
       "id": "id:1181017",
       "loginId": "1181017",
       "name": "JPA93",
-      "points": 13,
+      "points": 16,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 18,
+      "rank": 9,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Neobrand",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 4,
+          "gwp": 0.66667,
+          "points": 3,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-22",
@@ -1705,9 +1768,9 @@
           "tier": "C16"
         }
       ],
-      "seasonScore": 13,
+      "seasonScore": 16,
       "tied": false,
-      "weakestCounted": null,
+      "weakestCounted": 0,
       "weeklyWins": 0,
       "weeklyWinsProvisional": 0,
       "xHandle": null
@@ -1730,7 +1793,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -1771,7 +1834,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 293,
+      "rank": 298,
       "results": [
         {
           "counted": true,
@@ -1838,7 +1901,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 224,
+      "rank": 230,
       "results": [
         {
           "counted": true,
@@ -1879,7 +1942,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 327,
+      "rank": 333,
       "results": [
         {
           "counted": true,
@@ -1935,7 +1998,7 @@
       "priorNames": [
         "chase00111"
       ],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -1960,11 +2023,11 @@
     },
     "id:1202235": {
       "bracketMatches": [],
-      "countedResults": 2,
+      "countedResults": 3,
       "counts": {
         "distinctDecks": 1,
-        "starts": 2,
-        "top16": 1,
+        "starts": 3,
+        "top16": 2,
         "top2": 0,
         "top4": 0,
         "top8": 0,
@@ -1973,11 +2036,24 @@
       "id": "id:1202235",
       "loginId": "1202235",
       "name": "wolf2222",
-      "points": 1,
+      "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 268,
+      "rank": 216,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 13,
+          "gwp": 0.58333,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -2005,7 +2081,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 1,
+      "seasonScore": 2,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -2555,7 +2631,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 271,
+      "rank": 278,
       "results": [
         {
           "counted": true,
@@ -2609,7 +2685,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 283,
+      "rank": 288,
       "results": [
         {
           "counted": true,
@@ -2676,7 +2752,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -2717,7 +2793,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 207,
+      "rank": 212,
       "results": [
         {
           "counted": true,
@@ -2771,7 +2847,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -2825,7 +2901,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -2866,7 +2942,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -2907,7 +2983,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -2948,7 +3024,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 208,
+      "rank": 213,
       "results": [
         {
           "counted": true,
@@ -3002,7 +3078,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -3068,7 +3144,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 132,
+      "rank": 135,
       "results": [
         {
           "counted": true,
@@ -3109,7 +3185,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -3150,7 +3226,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -3191,7 +3267,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 319,
+      "rank": 325,
       "results": [
         {
           "counted": true,
@@ -3258,7 +3334,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 162,
+      "rank": 165,
       "results": [
         {
           "counted": true,
@@ -3338,7 +3414,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -3379,7 +3455,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -3548,7 +3624,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 224,
+      "rank": 230,
       "results": [
         {
           "counted": true,
@@ -3614,7 +3690,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -3728,7 +3804,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 41,
+      "rank": 42,
       "results": [
         {
           "counted": true,
@@ -3808,7 +3884,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 124,
+      "rank": 126,
       "results": [
         {
           "counted": true,
@@ -3950,7 +4026,7 @@
       "points": 8,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 51,
+      "rank": 52,
       "results": [
         {
           "counted": true,
@@ -4030,7 +4106,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 166,
+      "rank": 168,
       "results": [
         {
           "counted": true,
@@ -4135,7 +4211,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 132,
+      "rank": 135,
       "results": [
         {
           "counted": true,
@@ -4249,7 +4325,7 @@
       "points": 8,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 49,
+      "rank": 50,
       "results": [
         {
           "counted": true,
@@ -4311,6 +4387,84 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
+    "id:1640909": {
+      "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Dimir Midrange",
+          "opponentId": "id:2695862",
+          "opponentName": "JuanmaAT",
+          "pilotDeck": "Grixis Reanimator",
+          "result": "W",
+          "round": "F",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Eldrazi Tron",
+          "opponentId": "id:208654",
+          "opponentName": "nocturnal_pulse",
+          "pilotDeck": "Grixis Reanimator",
+          "result": "W",
+          "round": "QF",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Neobrand",
+          "opponentId": "id:1181017",
+          "opponentName": "JPA93",
+          "pilotDeck": "Grixis Reanimator",
+          "result": "W",
+          "round": "SF",
+          "tier": "C32"
+        }
+      ],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 1,
+        "top2": 1,
+        "top4": 1,
+        "top8": 1,
+        "wins": 1
+      },
+      "id": "id:1640909",
+      "loginId": "1640909",
+      "name": "FranMtg",
+      "points": 5,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 82,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Grixis Reanimator",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 1,
+          "gwp": 0.6875,
+          "points": 5,
+          "swissPoints": 15,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 5,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
     "id:1665945": {
       "bracketMatches": [],
       "countedResults": 1,
@@ -4329,7 +4483,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -4370,7 +4524,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -4411,7 +4565,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -4452,7 +4606,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 320,
+      "rank": 326,
       "results": [
         {
           "counted": true,
@@ -4506,7 +4660,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -4702,7 +4856,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 93,
+      "rank": 95,
       "results": [
         {
           "counted": true,
@@ -4782,7 +4936,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -4823,7 +4977,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -4864,7 +5018,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 294,
+      "rank": 299,
       "results": [
         {
           "counted": true,
@@ -4931,7 +5085,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -5241,7 +5395,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 105,
+      "rank": 108,
       "results": [
         {
           "counted": true,
@@ -5295,7 +5449,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 229,
+      "rank": 236,
       "results": [
         {
           "counted": true,
@@ -5527,7 +5681,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -5581,7 +5735,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 159,
+      "rank": 162,
       "results": [
         {
           "counted": true,
@@ -5648,7 +5802,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -5726,7 +5880,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 46,
+      "rank": 47,
       "results": [
         {
           "counted": true,
@@ -5871,7 +6025,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 333,
+      "rank": 339,
       "results": [
         {
           "counted": true,
@@ -5986,7 +6140,7 @@
       "points": 8,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 48,
+      "rank": 49,
       "results": [
         {
           "counted": true,
@@ -6077,7 +6231,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 91,
+      "rank": 93,
       "results": [
         {
           "counted": true,
@@ -6157,7 +6311,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -6198,7 +6352,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 300,
+      "rank": 306,
       "results": [
         {
           "counted": true,
@@ -6304,7 +6458,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -6423,7 +6577,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -6464,7 +6618,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 461,
+      "rank": 469,
       "results": [
         {
           "counted": true,
@@ -6505,7 +6659,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -6677,7 +6831,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -6780,6 +6934,18 @@
     },
     "id:1942357": {
       "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Neobrand",
+          "opponentId": "id:1181017",
+          "opponentName": "JPA93",
+          "pilotDeck": "Azorius Control",
+          "result": "L",
+          "round": "QF",
+          "tier": "C32"
+        },
         {
           "date": "2026-12-22",
           "event": "Modern Challenge 16",
@@ -7012,21 +7178,34 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 1,
-        "starts": 23,
-        "top16": 18,
+        "starts": 24,
+        "top16": 19,
         "top2": 2,
         "top4": 5,
-        "top8": 14,
+        "top8": 15,
         "wins": 1
       },
       "id": "id:1942357",
       "loginId": "1942357",
       "name": "nahuel10",
-      "points": 40,
+      "points": 42,
       "premierPoints": 0,
       "priorNames": [],
       "rank": 3,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Azorius Control",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 5,
+          "gwp": 0.75,
+          "points": 2,
+          "swissPoints": 18,
+          "tier": "C32"
+        },
         {
           "counted": false,
           "date": "2026-12-23",
@@ -7210,7 +7389,7 @@
           "tier": "C32"
         },
         {
-          "counted": true,
+          "counted": false,
           "date": "2026-12-09",
           "deck": "Azorius Control",
           "event": "Modern Challenge 32",
@@ -7365,7 +7544,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 193,
+      "rank": 198,
       "results": [
         {
           "counted": true,
@@ -7419,7 +7598,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 164,
+      "rank": 166,
       "results": [
         {
           "counted": true,
@@ -7525,7 +7704,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 131,
+      "rank": 134,
       "results": [
         {
           "counted": true,
@@ -7800,7 +7979,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 169,
+      "rank": 172,
       "results": [
         {
           "counted": true,
@@ -8285,7 +8464,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 233,
+      "rank": 240,
       "results": [
         {
           "counted": true,
@@ -8302,6 +8481,47 @@
         }
       ],
       "seasonScore": 1,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
+    "id:2041569": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 0,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:2041569",
+      "loginId": "2041569",
+      "name": "terrypolitis",
+      "points": 0,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 398,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Grixis Reanimator",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 23,
+          "gwp": 0.5,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 0,
       "tied": true,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -8586,7 +8806,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -8611,6 +8831,18 @@
     },
     "id:2064081": {
       "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Eldrazi Tron",
+          "opponentId": "id:535716",
+          "opponentName": "Capitano_CL",
+          "pilotDeck": "Affinity",
+          "result": "L",
+          "round": "QF",
+          "tier": "C32"
+        },
         {
           "date": "2026-12-14",
           "event": "Modern Challenge 32",
@@ -8660,24 +8892,37 @@
           "tier": "C32"
         }
       ],
-      "countedResults": 5,
+      "countedResults": 6,
       "counts": {
-        "distinctDecks": 4,
-        "starts": 5,
-        "top16": 2,
+        "distinctDecks": 5,
+        "starts": 6,
+        "top16": 3,
         "top2": 1,
         "top4": 1,
-        "top8": 2,
+        "top8": 3,
         "wins": 1
       },
       "id": "id:2064081",
       "loginId": "2064081",
       "name": "SuperCow12653",
-      "points": 7,
+      "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 55,
+      "rank": 39,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Affinity",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 8,
+          "gwp": 0.625,
+          "points": 2,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-21",
@@ -8744,7 +8989,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 7,
+      "seasonScore": 9,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -8769,7 +9014,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -8823,7 +9068,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 194,
+      "rank": 199,
       "results": [
         {
           "counted": true,
@@ -8859,6 +9104,60 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
+    "id:208654": {
+      "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Grixis Reanimator",
+          "opponentId": "id:1640909",
+          "opponentName": "FranMtg",
+          "pilotDeck": "Eldrazi Tron",
+          "result": "L",
+          "round": "QF",
+          "tier": "C32"
+        }
+      ],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 1,
+        "top2": 0,
+        "top4": 0,
+        "top8": 1,
+        "wins": 0
+      },
+      "id": "id:208654",
+      "loginId": "208654",
+      "name": "nocturnal_pulse",
+      "points": 2,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 184,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 7,
+          "gwp": 0.71429,
+          "points": 2,
+          "swissPoints": 15,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 2,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
     "id:2095923": {
       "bracketMatches": [],
       "countedResults": 1,
@@ -8877,7 +9176,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -8918,7 +9217,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 273,
+      "rank": 280,
       "results": [
         {
           "counted": true,
@@ -9009,7 +9308,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 86,
+      "rank": 87,
       "results": [
         {
           "counted": true,
@@ -9076,7 +9375,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 152,
+      "rank": 155,
       "results": [
         {
           "counted": true,
@@ -9155,7 +9454,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -9220,7 +9519,7 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 4,
-        "starts": 11,
+        "starts": 12,
         "top16": 7,
         "top2": 0,
         "top4": 1,
@@ -9235,6 +9534,19 @@
       "priorNames": [],
       "rank": 37,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Azorius Control",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 22,
+          "gwp": 0.5,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -9314,7 +9626,7 @@
           "tier": "C32"
         },
         {
-          "counted": true,
+          "counted": false,
           "date": "2026-12-14",
           "deck": "Azorius Control",
           "event": "Modern Challenge 32",
@@ -9429,7 +9741,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 110,
+      "rank": 113,
       "results": [
         {
           "counted": true,
@@ -9599,7 +9911,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 220,
+      "rank": 226,
       "results": [
         {
           "counted": true,
@@ -9713,7 +10025,7 @@
       "points": 14,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 13,
+      "rank": 14,
       "results": [
         {
           "counted": false,
@@ -9949,7 +10261,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 157,
+      "rank": 160,
       "results": [
         {
           "counted": true,
@@ -10053,7 +10365,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 106,
+      "rank": 109,
       "results": [
         {
           "counted": true,
@@ -10133,7 +10445,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -10199,7 +10511,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 108,
+      "rank": 111,
       "results": [
         {
           "counted": true,
@@ -10253,7 +10565,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -10294,7 +10606,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 461,
+      "rank": 469,
       "results": [
         {
           "counted": true,
@@ -10360,7 +10672,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 117,
+      "rank": 119,
       "results": [
         {
           "counted": true,
@@ -10409,6 +10721,47 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
+    "id:2185747": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 1,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:2185747",
+      "loginId": "2185747",
+      "name": "KingHairy",
+      "points": 1,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 230,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Azorius Control",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 10,
+          "gwp": 0.625,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 1,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
     "id:2198387": {
       "bracketMatches": [],
       "countedResults": 1,
@@ -10427,7 +10780,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -10517,7 +10870,7 @@
       "points": 8,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 52,
+      "rank": 53,
       "results": [
         {
           "counted": true,
@@ -10610,7 +10963,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 269,
+      "rank": 276,
       "results": [
         {
           "counted": true,
@@ -10664,7 +11017,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 295,
+      "rank": 300,
       "results": [
         {
           "counted": true,
@@ -10731,7 +11084,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -10772,7 +11125,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 326,
+      "rank": 332,
       "results": [
         {
           "counted": true,
@@ -10826,7 +11179,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -10880,7 +11233,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 204,
+      "rank": 209,
       "results": [
         {
           "counted": true,
@@ -10960,7 +11313,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 122,
+      "rank": 124,
       "results": [
         {
           "counted": true,
@@ -11157,7 +11510,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -11211,7 +11564,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 186,
+      "rank": 191,
       "results": [
         {
           "counted": true,
@@ -11265,7 +11618,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 196,
+      "rank": 201,
       "results": [
         {
           "counted": true,
@@ -11344,7 +11697,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -11385,7 +11738,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 299,
+      "rank": 305,
       "results": [
         {
           "counted": true,
@@ -11478,7 +11831,7 @@
       "points": 4,
       "premierPoints": 2,
       "priorNames": [],
-      "rank": 128,
+      "rank": 131,
       "results": [
         {
           "counted": true,
@@ -11569,7 +11922,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 43,
+      "rank": 44,
       "results": [
         {
           "counted": true,
@@ -11701,7 +12054,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 186,
+      "rank": 191,
       "results": [
         {
           "counted": true,
@@ -11742,7 +12095,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 229,
+      "rank": 236,
       "results": [
         {
           "counted": true,
@@ -11783,7 +12136,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -11824,7 +12177,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 233,
+      "rank": 240,
       "results": [
         {
           "counted": true,
@@ -11865,7 +12218,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 309,
+      "rank": 315,
       "results": [
         {
           "counted": true,
@@ -11932,7 +12285,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 214,
+      "rank": 219,
       "results": [
         {
           "counted": true,
@@ -12012,7 +12365,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -12053,7 +12406,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -12094,7 +12447,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 220,
+      "rank": 226,
       "results": [
         {
           "counted": true,
@@ -12135,7 +12488,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -12176,7 +12529,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -12242,7 +12595,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 146,
+      "rank": 149,
       "results": [
         {
           "counted": true,
@@ -12345,7 +12698,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 40,
+      "rank": 41,
       "results": [
         {
           "counted": true,
@@ -12477,7 +12830,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 312,
+      "rank": 319,
       "results": [
         {
           "counted": true,
@@ -12569,7 +12922,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -12623,7 +12976,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 152,
+      "rank": 155,
       "results": [
         {
           "counted": true,
@@ -12845,7 +13198,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -12911,7 +13264,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -13171,7 +13524,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 127,
+      "rank": 130,
       "results": [
         {
           "counted": false,
@@ -13355,7 +13708,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 121,
+      "rank": 123,
       "results": [
         {
           "counted": true,
@@ -13422,7 +13775,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -13463,7 +13816,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -13504,7 +13857,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 167,
+      "rank": 169,
       "results": [
         {
           "counted": true,
@@ -13584,7 +13937,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 324,
+      "rank": 330,
       "results": [
         {
           "counted": true,
@@ -13742,7 +14095,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -13783,7 +14136,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -13824,7 +14177,7 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 5,
-        "starts": 12,
+        "starts": 13,
         "top16": 7,
         "top2": 1,
         "top4": 1,
@@ -13839,6 +14192,19 @@
       "priorNames": [],
       "rank": 31,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 18,
+          "gwp": 0.5,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        },
         {
           "counted": false,
           "date": "2026-12-24",
@@ -13931,7 +14297,7 @@
           "tier": "C32"
         },
         {
-          "counted": true,
+          "counted": false,
           "date": "2026-12-11",
           "deck": "Amulet Titan",
           "event": "Modern Challenge 32",
@@ -14021,7 +14387,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 461,
+      "rank": 469,
       "results": [
         {
           "counted": true,
@@ -14075,7 +14441,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -14245,7 +14611,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 206,
+      "rank": 211,
       "results": [
         {
           "counted": true,
@@ -14375,7 +14741,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 102,
+      "rank": 105,
       "results": [
         {
           "counted": true,
@@ -14429,7 +14795,7 @@
       "points": 4,
       "premierPoints": 4,
       "priorNames": [],
-      "rank": 130,
+      "rank": 133,
       "results": [
         {
           "counted": true,
@@ -14483,7 +14849,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 186,
+      "rank": 191,
       "results": [
         {
           "counted": true,
@@ -14524,7 +14890,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -14674,7 +15040,7 @@
       "points": 15,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 8,
+      "rank": 10,
       "results": [
         {
           "counted": true,
@@ -14767,7 +15133,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 311,
+      "rank": 317,
       "results": [
         {
           "counted": true,
@@ -14847,7 +15213,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 156,
+      "rank": 159,
       "results": [
         {
           "counted": true,
@@ -14914,7 +15280,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 233,
+      "rank": 240,
       "results": [
         {
           "counted": true,
@@ -14955,7 +15321,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 331,
+      "rank": 336,
       "results": [
         {
           "counted": true,
@@ -15009,7 +15375,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -15050,7 +15416,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -15128,7 +15494,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 89,
+      "rank": 91,
       "results": [
         {
           "counted": true,
@@ -15208,7 +15574,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 253,
+      "rank": 261,
       "results": [
         {
           "counted": true,
@@ -15249,7 +15615,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -15448,7 +15814,7 @@
       "priorNames": [
         "MegaSwampert"
       ],
-      "rank": 87,
+      "rank": 88,
       "results": [
         {
           "counted": true,
@@ -15551,7 +15917,7 @@
       "points": 7,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 54,
+      "rank": 55,
       "results": [
         {
           "counted": true,
@@ -15605,7 +15971,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -15646,7 +16012,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -15712,7 +16078,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 112,
+      "rank": 115,
       "results": [
         {
           "counted": true,
@@ -15779,7 +16145,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 292,
+      "rank": 297,
       "results": [
         {
           "counted": true,
@@ -15964,7 +16330,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -16018,7 +16384,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -16042,25 +16408,75 @@
       "xHandle": null
     },
     "id:2695862": {
-      "bracketMatches": [],
-      "countedResults": 3,
+      "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Grixis Reanimator",
+          "opponentId": "id:1640909",
+          "opponentName": "FranMtg",
+          "pilotDeck": "Dimir Midrange",
+          "result": "L",
+          "round": "F",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Rakdos Midrange",
+          "opponentId": "id:3600551",
+          "opponentName": "fabiopeace",
+          "pilotDeck": "Dimir Midrange",
+          "result": "W",
+          "round": "QF",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Eldrazi Tron",
+          "opponentId": "id:535716",
+          "opponentName": "Capitano_CL",
+          "pilotDeck": "Dimir Midrange",
+          "result": "W",
+          "round": "SF",
+          "tier": "C32"
+        }
+      ],
+      "countedResults": 4,
       "counts": {
         "distinctDecks": 1,
-        "starts": 3,
-        "top16": 1,
-        "top2": 0,
-        "top4": 0,
-        "top8": 0,
+        "starts": 4,
+        "top16": 2,
+        "top2": 1,
+        "top4": 1,
+        "top8": 1,
         "wins": 0
       },
       "id": "id:2695862",
       "loginId": "2695862",
       "name": "JuanmaAT",
-      "points": 1,
+      "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 286,
+      "rank": 90,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Dimir Midrange",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 2,
+          "gwp": 0.66667,
+          "points": 4,
+          "swissPoints": 15,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-13",
@@ -16101,7 +16517,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 1,
+      "seasonScore": 5,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -16126,7 +16542,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -16321,7 +16737,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 202,
+      "rank": 207,
       "results": [
         {
           "counted": true,
@@ -16375,7 +16791,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 224,
+      "rank": 230,
       "results": [
         {
           "counted": true,
@@ -16416,7 +16832,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -16482,7 +16898,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 119,
+      "rank": 121,
       "results": [
         {
           "counted": true,
@@ -16562,7 +16978,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -16616,7 +17032,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -16657,7 +17073,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -16698,7 +17114,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 313,
+      "rank": 320,
       "results": [
         {
           "counted": true,
@@ -16752,7 +17168,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -16793,7 +17209,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 298,
+      "rank": 304,
       "results": [
         {
           "counted": true,
@@ -16873,7 +17289,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -17333,7 +17749,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -17374,7 +17790,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 229,
+      "rank": 236,
       "results": [
         {
           "counted": true,
@@ -17463,7 +17879,7 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 1,
-        "starts": 24,
+        "starts": 25,
         "top16": 6,
         "top2": 1,
         "top4": 1,
@@ -17478,6 +17894,19 @@
       "priorNames": [],
       "rank": 23,
       "results": [
+        {
+          "counted": false,
+          "date": "2026-12-25",
+          "deck": "Boros Energy",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 25,
+          "gwp": 0.42857,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": false,
           "date": "2026-12-24",
@@ -17816,7 +18245,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -17857,7 +18286,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -17911,7 +18340,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 160,
+      "rank": 163,
       "results": [
         {
           "counted": true,
@@ -17978,7 +18407,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -18044,7 +18473,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 95,
+      "rank": 97,
       "results": [
         {
           "counted": true,
@@ -18137,7 +18566,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 304,
+      "rank": 310,
       "results": [
         {
           "counted": true,
@@ -18230,7 +18659,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -18271,7 +18700,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 220,
+      "rank": 226,
       "results": [
         {
           "counted": true,
@@ -18325,7 +18754,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 126,
+      "rank": 129,
       "results": [
         {
           "counted": true,
@@ -18444,7 +18873,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 409,
+      "rank": 418,
       "results": [
         {
           "counted": true,
@@ -18485,7 +18914,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -18526,7 +18955,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -18854,7 +19283,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -18920,7 +19349,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -18986,7 +19415,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 115,
+      "rank": 117,
       "results": [
         {
           "counted": true,
@@ -19040,7 +19469,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -19081,7 +19510,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 330,
+      "rank": 335,
       "results": [
         {
           "counted": true,
@@ -19135,7 +19564,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 323,
+      "rank": 329,
       "results": [
         {
           "counted": true,
@@ -19189,7 +19618,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 224,
+      "rank": 230,
       "results": [
         {
           "counted": true,
@@ -19230,7 +19659,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -19401,7 +19830,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 178,
+      "rank": 181,
       "results": [
         {
           "counted": true,
@@ -19442,7 +19871,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 165,
+      "rank": 167,
       "results": [
         {
           "counted": true,
@@ -19637,7 +20066,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 109,
+      "rank": 112,
       "results": [
         {
           "counted": true,
@@ -19769,7 +20198,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 302,
+      "rank": 308,
       "results": [
         {
           "counted": true,
@@ -19901,7 +20330,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 461,
+      "rank": 469,
       "results": [
         {
           "counted": true,
@@ -19955,7 +20384,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 178,
+      "rank": 181,
       "results": [
         {
           "counted": true,
@@ -20009,7 +20438,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 198,
+      "rank": 203,
       "results": [
         {
           "counted": true,
@@ -20063,7 +20492,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -20129,7 +20558,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 97,
+      "rank": 100,
       "results": [
         {
           "counted": true,
@@ -20248,7 +20677,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -20289,7 +20718,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 276,
+      "rank": 282,
       "results": [
         {
           "counted": true,
@@ -20343,7 +20772,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -20926,7 +21355,7 @@
       "points": 15,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 10,
+      "rank": 12,
       "results": [
         {
           "counted": true,
@@ -21071,7 +21500,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -21099,7 +21528,7 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 2,
-        "starts": 16,
+        "starts": 17,
         "top16": 3,
         "top2": 0,
         "top4": 0,
@@ -21112,8 +21541,21 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 170,
+      "rank": 173,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Boros Energy",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 21,
+          "gwp": 0.47059,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        },
         {
           "counted": false,
           "date": "2026-12-22",
@@ -21310,7 +21752,7 @@
           "tier": "C32"
         },
         {
-          "counted": true,
+          "counted": false,
           "date": "2026-12-01",
           "deck": "Boros Energy",
           "event": "Modern Challenge 32",
@@ -21348,7 +21790,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 253,
+      "rank": 261,
       "results": [
         {
           "counted": true,
@@ -21389,7 +21831,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 285,
+      "rank": 290,
       "results": [
         {
           "counted": true,
@@ -21443,7 +21885,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 296,
+      "rank": 302,
       "results": [
         {
           "counted": true,
@@ -21691,7 +22133,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 200,
+      "rank": 205,
       "results": [
         {
           "counted": true,
@@ -21745,7 +22187,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -21786,7 +22228,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -21852,7 +22294,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -21893,7 +22335,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -21947,7 +22389,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 154,
+      "rank": 157,
       "results": [
         {
           "counted": true,
@@ -22014,7 +22456,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 253,
+      "rank": 261,
       "results": [
         {
           "counted": true,
@@ -22055,7 +22497,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 308,
+      "rank": 314,
       "results": [
         {
           "counted": true,
@@ -22122,7 +22564,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -22163,7 +22605,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -22204,7 +22646,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -22245,7 +22687,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 266,
+      "rank": 274,
       "results": [
         {
           "counted": true,
@@ -22299,7 +22741,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 280,
+      "rank": 285,
       "results": [
         {
           "counted": true,
@@ -22353,7 +22795,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -22394,7 +22836,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 271,
+      "rank": 278,
       "results": [
         {
           "counted": true,
@@ -22448,7 +22890,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -22489,7 +22931,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -22530,7 +22972,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 317,
+      "rank": 323,
       "results": [
         {
           "counted": true,
@@ -22566,6 +23008,47 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
+    "id:301933": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 0,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:301933",
+      "loginId": "301933",
+      "name": "Phryziel",
+      "points": 0,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 340,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Goryo's Vengeance",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 17,
+          "gwp": 0.53333,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 0,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
     "id:3021329": {
       "bracketMatches": [],
       "countedResults": 3,
@@ -22584,7 +23067,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 291,
+      "rank": 295,
       "results": [
         {
           "counted": true,
@@ -22676,7 +23159,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 148,
+      "rank": 150,
       "results": [
         {
           "counted": true,
@@ -22730,7 +23213,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -22771,7 +23254,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -23054,7 +23537,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 209,
+      "rank": 214,
       "results": [
         {
           "counted": true,
@@ -23134,7 +23617,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 180,
+      "rank": 184,
       "results": [
         {
           "counted": true,
@@ -23175,7 +23658,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -23216,7 +23699,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 270,
+      "rank": 277,
       "results": [
         {
           "counted": true,
@@ -23270,7 +23753,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -23311,7 +23794,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 289,
+      "rank": 293,
       "results": [
         {
           "counted": true,
@@ -23483,7 +23966,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -23524,7 +24007,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 210,
+      "rank": 215,
       "results": [
         {
           "counted": true,
@@ -23591,7 +24074,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 211,
+      "rank": 217,
       "results": [
         {
           "counted": true,
@@ -23658,7 +24141,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 307,
+      "rank": 313,
       "results": [
         {
           "counted": true,
@@ -23738,7 +24221,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 101,
+      "rank": 103,
       "results": [
         {
           "counted": true,
@@ -23930,7 +24413,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 44,
+      "rank": 45,
       "results": [
         {
           "counted": true,
@@ -24036,7 +24519,7 @@
       "points": 4,
       "premierPoints": 4,
       "priorNames": [],
-      "rank": 129,
+      "rank": 132,
       "results": [
         {
           "counted": true,
@@ -24102,7 +24585,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 118,
+      "rank": 120,
       "results": [
         {
           "counted": true,
@@ -24169,7 +24652,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -24210,7 +24693,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 267,
+      "rank": 275,
       "results": [
         {
           "counted": true,
@@ -24264,7 +24747,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 290,
+      "rank": 294,
       "results": [
         {
           "counted": true,
@@ -24331,7 +24814,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -24372,7 +24855,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -24397,10 +24880,10 @@
     },
     "id:3102003": {
       "bracketMatches": [],
-      "countedResults": 2,
+      "countedResults": 3,
       "counts": {
         "distinctDecks": 1,
-        "starts": 2,
+        "starts": 3,
         "top16": 1,
         "top2": 0,
         "top4": 0,
@@ -24413,8 +24896,21 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 275,
+      "rank": 296,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Living End",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 28,
+          "gwp": 0.41667,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -24467,7 +24963,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -24508,7 +25004,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 229,
+      "rank": 236,
       "results": [
         {
           "counted": true,
@@ -24562,7 +25058,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 161,
+      "rank": 164,
       "results": [
         {
           "counted": true,
@@ -24629,7 +25125,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -24670,7 +25166,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 281,
+      "rank": 286,
       "results": [
         {
           "counted": true,
@@ -24724,7 +25220,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -24778,7 +25274,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -24832,7 +25328,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 205,
+      "rank": 210,
       "results": [
         {
           "counted": true,
@@ -25027,7 +25523,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 94,
+      "rank": 96,
       "results": [
         {
           "counted": true,
@@ -25120,7 +25616,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -25131,6 +25627,47 @@
           "eventId": "12860548",
           "finish": 31,
           "gwp": 0.5,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 0,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
+    "id:3135040": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 0,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:3135040",
+      "loginId": "3135040",
+      "name": "nanab30",
+      "points": 0,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 469,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Dimir Midrange",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 30,
+          "gwp": 0.4,
           "points": 0,
           "swissPoints": 6,
           "tier": "C32"
@@ -25161,7 +25698,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -25202,7 +25739,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -25280,7 +25817,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 88,
+      "rank": 89,
       "results": [
         {
           "counted": true,
@@ -25347,7 +25884,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 314,
+      "rank": 321,
       "results": [
         {
           "counted": true,
@@ -25410,11 +25947,11 @@
           "tier": "C32"
         }
       ],
-      "countedResults": 9,
+      "countedResults": 10,
       "counts": {
         "distinctDecks": 2,
-        "starts": 9,
-        "top16": 2,
+        "starts": 10,
+        "top16": 3,
         "top2": 0,
         "top4": 1,
         "top8": 1,
@@ -25423,11 +25960,24 @@
       "id": "id:3143623",
       "loginId": "3143623",
       "name": "Fransadness",
-      "points": 4,
+      "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 114,
+      "rank": 99,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Amulet Titan",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 11,
+          "gwp": 0.52941,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-24",
@@ -25546,9 +26096,9 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 4,
+      "seasonScore": 5,
       "tied": false,
-      "weakestCounted": null,
+      "weakestCounted": 0,
       "weeklyWins": 0,
       "weeklyWinsProvisional": 0,
       "xHandle": null
@@ -25596,7 +26146,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -25637,7 +26187,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 329,
+      "rank": 334,
       "results": [
         {
           "counted": true,
@@ -25691,7 +26241,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -25757,7 +26307,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 111,
+      "rank": 114,
       "results": [
         {
           "counted": true,
@@ -25940,7 +26490,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -25981,7 +26531,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 277,
+      "rank": 283,
       "results": [
         {
           "counted": true,
@@ -26035,7 +26585,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -26089,7 +26639,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 191,
+      "rank": 196,
       "results": [
         {
           "counted": true,
@@ -26143,7 +26693,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -26184,7 +26734,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -26225,7 +26775,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -26409,7 +26959,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 92,
+      "rank": 94,
       "results": [
         {
           "counted": true,
@@ -26514,7 +27064,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 120,
+      "rank": 122,
       "results": [
         {
           "counted": true,
@@ -26633,7 +27183,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -26699,7 +27249,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 136,
+      "rank": 139,
       "results": [
         {
           "counted": true,
@@ -26857,7 +27407,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -26898,7 +27448,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 461,
+      "rank": 469,
       "results": [
         {
           "counted": true,
@@ -26939,7 +27489,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 265,
+      "rank": 273,
       "results": [
         {
           "counted": true,
@@ -26993,7 +27543,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -27071,7 +27621,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 103,
+      "rank": 106,
       "results": [
         {
           "counted": true,
@@ -27125,7 +27675,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -27150,10 +27700,10 @@
     },
     "id:3227644": {
       "bracketMatches": [],
-      "countedResults": 3,
+      "countedResults": 4,
       "counts": {
         "distinctDecks": 3,
-        "starts": 3,
+        "starts": 4,
         "top16": 2,
         "top2": 0,
         "top4": 0,
@@ -27166,8 +27716,21 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 212,
+      "rank": 220,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Prowess",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 26,
+          "gwp": 0.4,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-24",
@@ -27233,7 +27796,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 253,
+      "rank": 261,
       "results": [
         {
           "counted": true,
@@ -27274,7 +27837,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 324,
+      "rank": 330,
       "results": [
         {
           "counted": true,
@@ -27328,7 +27891,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 284,
+      "rank": 289,
       "results": [
         {
           "counted": true,
@@ -27407,7 +27970,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 132,
+      "rank": 135,
       "results": [
         {
           "counted": true,
@@ -27461,7 +28024,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 203,
+      "rank": 208,
       "results": [
         {
           "counted": true,
@@ -27515,7 +28078,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -27556,7 +28119,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -27597,7 +28160,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -27638,7 +28201,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 321,
+      "rank": 327,
       "results": [
         {
           "counted": true,
@@ -27692,7 +28255,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 215,
+      "rank": 221,
       "results": [
         {
           "counted": true,
@@ -27772,7 +28335,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -27813,7 +28376,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -27854,7 +28417,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -27944,7 +28507,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 39,
+      "rank": 40,
       "results": [
         {
           "counted": true,
@@ -28088,7 +28651,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 47,
+      "rank": 48,
       "results": [
         {
           "counted": true,
@@ -28285,7 +28848,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 278,
+      "rank": 284,
       "results": [
         {
           "counted": true,
@@ -28833,7 +29396,7 @@
       "points": 13,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 14,
+      "rank": 15,
       "results": [
         {
           "counted": true,
@@ -28965,7 +29528,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 99,
+      "rank": 102,
       "results": [
         {
           "counted": true,
@@ -29084,7 +29647,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 151,
+      "rank": 154,
       "results": [
         {
           "counted": true,
@@ -29138,7 +29701,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -29324,7 +29887,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -29365,7 +29928,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -29586,7 +30149,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 282,
+      "rank": 287,
       "results": [
         {
           "counted": true,
@@ -29640,7 +30203,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -29681,7 +30244,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -29722,7 +30285,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -29772,10 +30335,10 @@
           "tier": "C32"
         }
       ],
-      "countedResults": 2,
+      "countedResults": 3,
       "counts": {
         "distinctDecks": 2,
-        "starts": 2,
+        "starts": 3,
         "top16": 1,
         "top2": 0,
         "top4": 1,
@@ -29788,8 +30351,21 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 147,
+      "rank": 152,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Prowess",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 24,
+          "gwp": 0.53333,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -29891,7 +30467,7 @@
       "points": 7,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 53,
+      "rank": 54,
       "results": [
         {
           "counted": true,
@@ -29994,7 +30570,7 @@
       "points": 8,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 50,
+      "rank": 51,
       "results": [
         {
           "counted": true,
@@ -30074,7 +30650,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -30115,7 +30691,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 369,
+      "rank": 377,
       "results": [
         {
           "counted": true,
@@ -30156,7 +30732,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 306,
+      "rank": 312,
       "results": [
         {
           "counted": true,
@@ -30260,7 +30836,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 84,
+      "rank": 85,
       "results": [
         {
           "counted": true,
@@ -30604,7 +31180,7 @@
       "points": 13,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 16,
+      "rank": 17,
       "results": [
         {
           "counted": true,
@@ -30761,7 +31337,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 150,
+      "rank": 153,
       "results": [
         {
           "counted": true,
@@ -30828,7 +31404,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -30918,7 +31494,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 45,
+      "rank": 46,
       "results": [
         {
           "counted": true,
@@ -31024,7 +31600,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 305,
+      "rank": 311,
       "results": [
         {
           "counted": true,
@@ -31104,7 +31680,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 220,
+      "rank": 226,
       "results": [
         {
           "counted": true,
@@ -31145,7 +31721,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 473,
+      "rank": 482,
       "results": [
         {
           "counted": true,
@@ -31186,7 +31762,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -31227,7 +31803,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 233,
+      "rank": 240,
       "results": [
         {
           "counted": true,
@@ -31281,7 +31857,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 125,
+      "rank": 127,
       "results": [
         {
           "counted": true,
@@ -31387,7 +31963,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 224,
+      "rank": 230,
       "results": [
         {
           "counted": true,
@@ -31441,7 +32017,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 199,
+      "rank": 204,
       "results": [
         {
           "counted": true,
@@ -31495,7 +32071,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -31549,7 +32125,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 197,
+      "rank": 202,
       "results": [
         {
           "counted": true,
@@ -31640,7 +32216,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 107,
+      "rank": 110,
       "results": [
         {
           "counted": true,
@@ -31730,10 +32306,10 @@
           "tier": "C32"
         }
       ],
-      "countedResults": 6,
+      "countedResults": 7,
       "counts": {
         "distinctDecks": 1,
-        "starts": 6,
+        "starts": 7,
         "top16": 4,
         "top2": 0,
         "top4": 0,
@@ -31746,8 +32322,21 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 100,
+      "rank": 104,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Rakdos Midrange",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 27,
+          "gwp": 0.42857,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-24",
@@ -31854,7 +32443,7 @@
       "priorNames": [
         "MARZIANO"
       ],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -31895,7 +32484,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -31936,7 +32525,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -31977,7 +32566,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -32002,10 +32591,10 @@
     },
     "id:3477626": {
       "bracketMatches": [],
-      "countedResults": 2,
+      "countedResults": 3,
       "counts": {
         "distinctDecks": 1,
-        "starts": 2,
+        "starts": 3,
         "top16": 0,
         "top2": 0,
         "top4": 0,
@@ -32018,8 +32607,21 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 328,
+      "rank": 318,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Esper Reanimator",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 31,
+          "gwp": 0.4,
+          "points": 0,
+          "swissPoints": 6,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-18",
@@ -32072,7 +32674,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 288,
+      "rank": 292,
       "results": [
         {
           "counted": true,
@@ -32224,7 +32826,7 @@
       "points": 13,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 17,
+      "rank": 18,
       "results": [
         {
           "counted": true,
@@ -32534,7 +33136,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 115,
+      "rank": 117,
       "results": [
         {
           "counted": true,
@@ -32730,7 +33332,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -32784,7 +33386,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 186,
+      "rank": 191,
       "results": [
         {
           "counted": true,
@@ -32825,7 +33427,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -32927,7 +33529,7 @@
       "points": 9,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 42,
+      "rank": 43,
       "results": [
         {
           "counted": true,
@@ -33007,7 +33609,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -33048,7 +33650,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -33126,7 +33728,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 90,
+      "rank": 92,
       "results": [
         {
           "counted": true,
@@ -33206,7 +33808,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -33247,7 +33849,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -33288,7 +33890,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 297,
+      "rank": 303,
       "results": [
         {
           "counted": true,
@@ -33368,7 +33970,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 390,
+      "rank": 398,
       "results": [
         {
           "counted": true,
@@ -33409,7 +34011,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -33834,7 +34436,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -33875,7 +34477,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -33997,10 +34599,10 @@
           "tier": "C16"
         }
       ],
-      "countedResults": 7,
+      "countedResults": 8,
       "counts": {
         "distinctDecks": 1,
-        "starts": 7,
+        "starts": 8,
         "top16": 6,
         "top2": 2,
         "top4": 3,
@@ -34013,8 +34615,21 @@
       "points": 14,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 12,
+      "rank": 13,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Azorius Control",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 19,
+          "gwp": 0.46667,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-24",
@@ -34352,7 +34967,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -34538,7 +35153,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 113,
+      "rank": 116,
       "results": [
         {
           "counted": true,
@@ -34631,7 +35246,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -34656,11 +35271,11 @@
     },
     "id:3565947": {
       "bracketMatches": [],
-      "countedResults": 4,
+      "countedResults": 5,
       "counts": {
         "distinctDecks": 2,
-        "starts": 4,
-        "top16": 2,
+        "starts": 5,
+        "top16": 3,
         "top2": 0,
         "top4": 0,
         "top8": 0,
@@ -34669,11 +35284,24 @@
       "id": "id:3565947",
       "loginId": "3565947",
       "name": "albertosd87",
-      "points": 2,
+      "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 213,
+      "rank": 171,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Boros Energy",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 9,
+          "gwp": 0.5625,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-21",
@@ -34727,7 +35355,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 2,
+      "seasonScore": 3,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -34752,7 +35380,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -34793,7 +35421,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -34834,7 +35462,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 246,
+      "rank": 254,
       "results": [
         {
           "counted": true,
@@ -34875,7 +35503,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 322,
+      "rank": 328,
       "results": [
         {
           "counted": true,
@@ -35058,7 +35686,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 352,
+      "rank": 359,
       "results": [
         {
           "counted": true,
@@ -35099,7 +35727,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 168,
+      "rank": 170,
       "results": [
         {
           "counted": true,
@@ -35161,6 +35789,47 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
+    "id:3598396": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 0,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:3598396",
+      "loginId": "3598396",
+      "name": "NOSLE",
+      "points": 0,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 367,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 20,
+          "gwp": 0.52941,
+          "points": 0,
+          "swissPoints": 9,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 0,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
     "id:3599027": {
       "bracketMatches": [],
       "countedResults": 1,
@@ -35179,7 +35848,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -35220,7 +35889,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 360,
+      "rank": 367,
       "results": [
         {
           "counted": true,
@@ -35243,13 +35912,67 @@
       "weeklyWinsProvisional": 0,
       "xHandle": null
     },
-    "id:375550": {
-      "bracketMatches": [],
-      "countedResults": 2,
+    "id:3600551": {
+      "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Dimir Midrange",
+          "opponentId": "id:2695862",
+          "opponentName": "JuanmaAT",
+          "pilotDeck": "Rakdos Midrange",
+          "result": "L",
+          "round": "QF",
+          "tier": "C32"
+        }
+      ],
+      "countedResults": 1,
       "counts": {
         "distinctDecks": 1,
-        "starts": 2,
+        "starts": 1,
         "top16": 1,
+        "top2": 0,
+        "top4": 0,
+        "top8": 1,
+        "wins": 0
+      },
+      "id": "id:3600551",
+      "loginId": "3600551",
+      "name": "fabiopeace",
+      "points": 2,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 181,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Rakdos Midrange",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 6,
+          "gwp": 0.64706,
+          "points": 2,
+          "swissPoints": 15,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 2,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
+    "id:375550": {
+      "bracketMatches": [],
+      "countedResults": 3,
+      "counts": {
+        "distinctDecks": 2,
+        "starts": 3,
+        "top16": 2,
         "top2": 0,
         "top4": 0,
         "top8": 0,
@@ -35258,11 +35981,24 @@
       "id": "id:375550",
       "loginId": "375550",
       "name": "EddDeedoo",
-      "points": 1,
+      "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 279,
+      "rank": 218,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 14,
+          "gwp": 0.57143,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-19",
@@ -35290,7 +36026,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 1,
+      "seasonScore": 2,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -35328,7 +36064,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 158,
+      "rank": 161,
       "results": [
         {
           "counted": true,
@@ -35395,7 +36131,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 303,
+      "rank": 309,
       "results": [
         {
           "counted": true,
@@ -35540,7 +36276,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 192,
+      "rank": 197,
       "results": [
         {
           "counted": true,
@@ -35607,7 +36343,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 186,
+      "rank": 191,
       "results": [
         {
           "counted": true,
@@ -35648,7 +36384,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -35830,7 +36566,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -35871,7 +36607,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 334,
+      "rank": 340,
       "results": [
         {
           "counted": true,
@@ -35925,7 +36661,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 155,
+      "rank": 158,
       "results": [
         {
           "counted": true,
@@ -35976,6 +36712,30 @@
     },
     "id:535716": {
       "bracketMatches": [
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Affinity",
+          "opponentId": "id:2064081",
+          "opponentName": "SuperCow12653",
+          "pilotDeck": "Eldrazi Tron",
+          "result": "W",
+          "round": "QF",
+          "tier": "C32"
+        },
+        {
+          "date": "2026-12-25",
+          "event": "Modern Challenge 32",
+          "eventId": "12863263",
+          "opponentDeck": "Dimir Midrange",
+          "opponentId": "id:2695862",
+          "opponentName": "JuanmaAT",
+          "pilotDeck": "Eldrazi Tron",
+          "result": "L",
+          "round": "SF",
+          "tier": "C32"
+        },
         {
           "date": "2026-12-07",
           "event": "Modern Challenge 32",
@@ -36028,21 +36788,34 @@
       "countedResults": 10,
       "counts": {
         "distinctDecks": 5,
-        "starts": 12,
-        "top16": 5,
+        "starts": 13,
+        "top16": 6,
         "top2": 2,
-        "top4": 2,
-        "top8": 3,
+        "top4": 3,
+        "top8": 4,
         "wins": 2
       },
       "id": "id:535716",
       "loginId": "535716",
       "name": "Capitano_CL",
-      "points": 14,
+      "points": 17,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 11,
+      "rank": 8,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Eldrazi Tron",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 3,
+          "gwp": 0.78571,
+          "points": 3,
+          "swissPoints": 15,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-24",
@@ -36135,7 +36908,7 @@
           "tier": "C32"
         },
         {
-          "counted": true,
+          "counted": false,
           "date": "2026-12-15",
           "deck": "Prowess",
           "event": "Modern Challenge 32",
@@ -36200,7 +36973,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 14,
+      "seasonScore": 17,
       "tied": false,
       "weakestCounted": 0,
       "weeklyWins": 0,
@@ -36225,7 +36998,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 417,
+      "rank": 426,
       "results": [
         {
           "counted": true,
@@ -36279,7 +37052,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -36320,7 +37093,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 274,
+      "rank": 281,
       "results": [
         {
           "counted": true,
@@ -36374,7 +37147,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 301,
+      "rank": 307,
       "results": [
         {
           "counted": true,
@@ -36480,7 +37253,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 258,
+      "rank": 266,
       "results": [
         {
           "counted": true,
@@ -36534,7 +37307,7 @@
       "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 123,
+      "rank": 125,
       "results": [
         {
           "counted": true,
@@ -36614,7 +37387,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 287,
+      "rank": 291,
       "results": [
         {
           "counted": true,
@@ -36681,7 +37454,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 383,
+      "rank": 391,
       "results": [
         {
           "counted": true,
@@ -36917,7 +37690,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -37015,10 +37788,10 @@
           "tier": "C32"
         }
       ],
-      "countedResults": 8,
+      "countedResults": 9,
       "counts": {
         "distinctDecks": 2,
-        "starts": 8,
+        "starts": 9,
         "top16": 5,
         "top2": 1,
         "top4": 1,
@@ -37031,8 +37804,21 @@
       "points": 13,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 15,
+      "rank": 16,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Goryo's Vengeance",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 32,
+          "gwp": 0.42857,
+          "points": 0,
+          "swissPoints": 3,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -37200,7 +37986,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 85,
+      "rank": 86,
       "results": [
         {
           "counted": true,
@@ -37254,7 +38040,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,
@@ -37308,7 +38094,7 @@
       "points": 2,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 171,
+      "rank": 174,
       "results": [
         {
           "counted": true,
@@ -37349,7 +38135,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -37366,6 +38152,47 @@
         }
       ],
       "seasonScore": 0,
+      "tied": true,
+      "weakestCounted": null,
+      "weeklyWins": 0,
+      "weeklyWinsProvisional": 0,
+      "xHandle": null
+    },
+    "id:708055": {
+      "bracketMatches": [],
+      "countedResults": 1,
+      "counts": {
+        "distinctDecks": 1,
+        "starts": 1,
+        "top16": 1,
+        "top2": 0,
+        "top4": 0,
+        "top8": 0,
+        "wins": 0
+      },
+      "id": "id:708055",
+      "loginId": "708055",
+      "name": "rodixSK",
+      "points": 1,
+      "premierPoints": 0,
+      "priorNames": [],
+      "rank": 240,
+      "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Goryo's Vengeance",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 12,
+          "gwp": 0.6,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        }
+      ],
+      "seasonScore": 1,
       "tied": true,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -37390,7 +38217,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 449,
+      "rank": 458,
       "results": [
         {
           "counted": true,
@@ -37431,7 +38258,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -37472,7 +38299,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 400,
+      "rank": 409,
       "results": [
         {
           "counted": true,
@@ -37513,7 +38340,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 233,
+      "rank": 240,
       "results": [
         {
           "counted": true,
@@ -37554,7 +38381,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 466,
+      "rank": 475,
       "results": [
         {
           "counted": true,
@@ -37620,7 +38447,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 96,
+      "rank": 98,
       "results": [
         {
           "counted": true,
@@ -37765,7 +38592,7 @@
       "points": 2,
       "premierPoints": 2,
       "priorNames": [],
-      "rank": 219,
+      "rank": 225,
       "results": [
         {
           "counted": true,
@@ -37857,7 +38684,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 145,
+      "rank": 148,
       "results": [
         {
           "counted": true,
@@ -37924,7 +38751,7 @@
       "points": 5,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 98,
+      "rank": 101,
       "results": [
         {
           "counted": true,
@@ -38042,7 +38869,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 149,
+      "rank": 151,
       "results": [
         {
           "counted": true,
@@ -38134,7 +38961,7 @@
       "points": 3,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 132,
+      "rank": 135,
       "results": [
         {
           "counted": true,
@@ -38175,7 +39002,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 316,
+      "rank": 322,
       "results": [
         {
           "counted": true,
@@ -38229,7 +39056,7 @@
       "points": 1,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 238,
+      "rank": 246,
       "results": [
         {
           "counted": true,
@@ -38270,7 +39097,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 439,
+      "rank": 448,
       "results": [
         {
           "counted": true,
@@ -38408,7 +39235,7 @@
       "points": 15,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 9,
+      "rank": 11,
       "results": [
         {
           "counted": true,
@@ -38524,11 +39351,11 @@
           "tier": "C16"
         }
       ],
-      "countedResults": 5,
+      "countedResults": 6,
       "counts": {
         "distinctDecks": 3,
-        "starts": 5,
-        "top16": 2,
+        "starts": 6,
+        "top16": 3,
         "top2": 0,
         "top4": 0,
         "top8": 1,
@@ -38537,11 +39364,24 @@
       "id": "id:962368",
       "loginId": "962368",
       "name": "Suechtler",
-      "points": 3,
+      "points": 4,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 163,
+      "rank": 128,
       "results": [
+        {
+          "counted": true,
+          "date": "2026-12-25",
+          "deck": "Prowess",
+          "event": "Modern Challenge 32",
+          "eventClass": "Challenge",
+          "eventId": "12863263",
+          "finish": 15,
+          "gwp": 0.55556,
+          "points": 1,
+          "swissPoints": 12,
+          "tier": "C32"
+        },
         {
           "counted": true,
           "date": "2026-12-23",
@@ -38608,7 +39448,7 @@
           "tier": "C32"
         }
       ],
-      "seasonScore": 3,
+      "seasonScore": 4,
       "tied": false,
       "weakestCounted": null,
       "weeklyWins": 0,
@@ -38633,7 +39473,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 344,
+      "rank": 351,
       "results": [
         {
           "counted": true,
@@ -38674,7 +39514,7 @@
       "points": 0,
       "premierPoints": 0,
       "priorNames": [],
-      "rank": 431,
+      "rank": 440,
       "results": [
         {
           "counted": true,

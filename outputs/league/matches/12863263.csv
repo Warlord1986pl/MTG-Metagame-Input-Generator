@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863263,2026-12-25,C32,Challenge,QF,Capitano_CL,535716,SuperCow12653,2064081,2,0,Eldrazi Tron,Affinity
+12863263,2026-12-25,C32,Challenge,QF,JuanmaAT,2695862,fabiopeace,3600551,2,1,Dimir Midrange,Rakdos Midrange
+12863263,2026-12-25,C32,Challenge,QF,FranMtg,1640909,nocturnal_pulse,208654,2,0,Grixis Reanimator,Eldrazi Tron
+12863263,2026-12-25,C32,Challenge,QF,JPA93,1181017,nahuel10,1942357,2,1,Neobrand,Azorius Control
+12863263,2026-12-25,C32,Challenge,SF,FranMtg,1640909,JPA93,1181017,2,0,Grixis Reanimator,Neobrand
+12863263,2026-12-25,C32,Challenge,SF,JuanmaAT,2695862,Capitano_CL,535716,2,1,Dimir Midrange,Eldrazi Tron
+12863263,2026-12-25,C32,Challenge,F,FranMtg,1640909,JuanmaAT,2695862,2,1,Grixis Reanimator,Dimir Midrange
