@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863268,2026-12-26,C32,Challenge,QF,yolad,3342362,nahuel10,1942357,2,1,Esper Midrange,Azorius Control
+12863268,2026-12-26,C32,Challenge,QF,_Bound_,3249208,EddDeedoo,375550,2,1,Grixis Reanimator,Eldrazi Tron
+12863268,2026-12-26,C32,Challenge,QF,musasabi,1210536,CliffBoyardee,2908645,2,1,Yawgmoth,Affinity
+12863268,2026-12-26,C32,Challenge,QF,Selfeisek,2042214,DemianDesposito10,2747375,2,1,Mono-Black Midrange,Boros Energy
+12863268,2026-12-26,C32,Challenge,SF,yolad,3342362,musasabi,1210536,2,0,Esper Midrange,Yawgmoth
+12863268,2026-12-26,C32,Challenge,SF,Selfeisek,2042214,_Bound_,3249208,2,0,Mono-Black Midrange,Grixis Reanimator
+12863268,2026-12-26,C32,Challenge,F,yolad,3342362,Selfeisek,2042214,2,0,Esper Midrange,Mono-Black Midrange

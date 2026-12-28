@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863273,2026-12-26,C32,Challenge,QF,FrankHolmquist,2472358,BranniganLaw,1193937,2,0,Boros Energy,Living End
+12863273,2026-12-26,C32,Challenge,QF,Terminus0,2180371,maximusdee,1805036,2,0,Dimir Midrange,Ruby Storm
+12863273,2026-12-26,C32,Challenge,QF,Selfeisek,2042214,JuanmaAT,2695862,2,0,Mono-Black Midrange,Dimir Midrange
+12863273,2026-12-26,C32,Challenge,QF,Jumba,2618500,Tasigurr,2830441,2,1,Eldrazi Tron,Belcher
+12863273,2026-12-26,C32,Challenge,SF,Jumba,2618500,FrankHolmquist,2472358,2,1,Eldrazi Tron,Boros Energy
+12863273,2026-12-26,C32,Challenge,SF,Selfeisek,2042214,Terminus0,2180371,2,0,Mono-Black Midrange,Dimir Midrange
+12863273,2026-12-26,C32,Challenge,F,Selfeisek,2042214,Jumba,2618500,2,0,Mono-Black Midrange,Eldrazi Tron
