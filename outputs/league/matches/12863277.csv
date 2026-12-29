@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863277,2026-12-27,C32,Challenge,QF,NJ5030,3042804,bugzbugs,3486773,2,1,Eldrazi Tron,Belcher
+12863277,2026-12-27,C32,Challenge,QF,ETBJezus,3040474,_Bound_,3249208,2,0,Dimir Midrange,Grixis Reanimator
+12863277,2026-12-27,C32,Challenge,QF,DemianDesposito10,2747375,selesneal,1618758,2,1,Boros Energy,Through the Breach
+12863277,2026-12-27,C32,Challenge,QF,ashame,2761370,Gochilles,710790,2,0,Esper Blink,Boros Burn
+12863277,2026-12-27,C32,Challenge,SF,NJ5030,3042804,DemianDesposito10,2747375,2,0,Eldrazi Tron,Boros Energy
+12863277,2026-12-27,C32,Challenge,SF,ashame,2761370,ETBJezus,3040474,2,1,Esper Blink,Dimir Midrange
+12863277,2026-12-27,C32,Challenge,F,ashame,2761370,NJ5030,3042804,2,0,Esper Blink,Eldrazi Tron

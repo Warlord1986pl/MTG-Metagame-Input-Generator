@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863282,2026-12-27,C32,Challenge,QF,Suechtler,962368,Selfeisek,2042214,2,1,Prowess,Mono-Black Midrange
+12863282,2026-12-27,C32,Challenge,QF,Savior0117,2464763,Lightspirit,3222070,2,1,Belcher,Azorius Control
+12863282,2026-12-27,C32,Challenge,QF,schnuckelpeter,2926422,Venom01,3535587,2,1,Dimir Midrange,Prowess
+12863282,2026-12-27,C32,Challenge,QF,_Elfkid_,2675769,Rashek,2702005,2,1,Affinity,Rakdos Midrange
+12863282,2026-12-27,C32,Challenge,SF,Suechtler,962368,Savior0117,2464763,2,1,Prowess,Belcher
+12863282,2026-12-27,C32,Challenge,SF,schnuckelpeter,2926422,_Elfkid_,2675769,2,1,Dimir Midrange,Affinity
+12863282,2026-12-27,C32,Challenge,F,Suechtler,962368,schnuckelpeter,2926422,2,0,Prowess,Dimir Midrange
