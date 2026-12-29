@@ -199,18 +199,20 @@
   ];
 
   // Seasons ranked under the k10 ruleset (from Winter 2026/27; the season JSON then carries
-  // ruleset: "k10") add two columns: Score (the sum of the pilot's K best results, the first ranking
-  // key) and Weekly wins. Every other season shows exactly SORTABLE_COLUMNS.
-  var K10_SCORE_COLUMN = { key: "score", label: "Score", get: function (p) { return p.seasonScore; }, defaultDirection: "desc" };
+  // ruleset: "k10") show the sum of the pilot's K best results (seasonScore, the first ranking key) as
+  // Points, and add Weekly wins. The all-results total (p.points) is not shown for them: it does not
+  // decide the rank, so next to the real points it only misled. Every other season shows exactly
+  // SORTABLE_COLUMNS.
+  var K10_POINTS_COLUMN = { key: "points", label: "Points", get: function (p) { return p.seasonScore; }, defaultDirection: "desc" };
   var K10_WEEKLY_COLUMN = { key: "weeklyWins", label: "Weekly wins", get: function (p) { return p.weeklyWins; }, defaultDirection: "desc" };
 
   function isK10(doc) { return !!(doc && doc.ruleset === "k10"); }
 
   function sortableColumns(doc) {
     if (!isK10(doc)) return SORTABLE_COLUMNS;
-    var cols = [SORTABLE_COLUMNS[0], K10_SCORE_COLUMN];
-    SORTABLE_COLUMNS.slice(1).forEach(function (c) {
-      cols.push(c);
+    var cols = [];
+    SORTABLE_COLUMNS.forEach(function (c) {
+      cols.push(c.key === "points" ? K10_POINTS_COLUMN : c);
       if (c.key === "wins") cols.push(K10_WEEKLY_COLUMN);
     });
     return cols;
@@ -549,6 +551,11 @@
     } else if (pageRows.length === 0) {
       box.appendChild(el("div", { class: "empty-state" }, ["No pilots match “" + state.searchQuery + "”."]));
     } else {
+      if (isK10(doc)) {
+        box.appendChild(el("p", { class: "note" }, [
+          "Points: each pilot's " + doc.countedResultsK + " best results of the season.",
+        ]));
+      }
       var tableScroll = el("div", { class: "table-scroll" });
       var table = el("table");
       table.appendChild(el("thead", {}, [
@@ -759,20 +766,25 @@
       // results table below.
       var challengeResults = pilot.results.filter(function (r) { return r.eventClass !== "Premier"; });
       var premierResults = pilot.results.filter(function (r) { return r.eventClass === "Premier"; });
-      var challengePoints = pilot.points - pilot.premierPoints;
+      // In a k10 season points are the sum of the counted (best K) results only, so the split is too.
+      var isK10Pilot = pilot.seasonScore != null;
+      var shownPoints = isK10Pilot ? pilot.seasonScore : pilot.points;
+      var shownPremierPoints = isK10Pilot
+        ? premierResults.reduce(function (sum, r) { return sum + (r.counted ? r.points : 0); }, 0)
+        : pilot.premierPoints;
+      var challengePoints = shownPoints - shownPremierPoints;
 
       var rankBlock = el("div", { class: "rank-points" }, [
         el("div", { class: "big" }, ["#" + rankLabel(pilot)]),
-        pilot.seasonScore != null
-          ? el("div", { class: "muted" }, ["Score " + pilot.seasonScore + " (best " + pilot.countedResults + " result" +
+        isK10Pilot
+          ? el("div", { class: "muted" }, [shownPoints + " pts (best " + pilot.countedResults + " result" +
               (pilot.countedResults === 1 ? "" : "s") + ")" +
               (pilot.weeklyWins ? " · " + pilot.weeklyWins + " weekly win" + (pilot.weeklyWins === 1 ? "" : "s") : "") +
               (pilot.weeklyWinsProvisional ? " · " + pilot.weeklyWinsProvisional + " provisional weekly win" +
                 (pilot.weeklyWinsProvisional === 1 ? "" : "s") : "")])
-          : null,
-        el("div", { class: "muted" }, [pilot.points + " pts total"]),
+          : el("div", { class: "muted" }, [shownPoints + " pts total"]),
         premierResults.length
-          ? el("div", { class: "muted" }, [challengePoints + " from Challenges, " + pilot.premierPoints + " from premier events"])
+          ? el("div", { class: "muted" }, [challengePoints + " from Challenges, " + shownPremierPoints + " from premier events"])
           : null,
       ]);
       headerCard.appendChild(el("div", { class: "profile-header" }, [nameBlock, rankBlock]));
@@ -823,13 +835,13 @@
       resultsCard.appendChild(el("div", { class: "section-title" }, ["Results"]));
       var scroll = el("div", { class: "table-scroll" });
       var table = el("table");
-      // k10 seasons flag each result that counts towards the season score.
+      // k10 seasons flag each result that counts towards the season points.
       var showCounted = pilot.results.some(function (r) { return r.counted != null; });
       var headCells = [
         el("th", {}, ["Date"]), el("th", {}, ["Event"]), el("th", {}, ["Tier"]),
         el("th", {}, ["Finish"]), el("th", {}, ["Deck"]), el("th", {}, ["Points"]),
       ];
-      if (showCounted) headCells.push(el("th", { title: "Counts towards the season score" }, ["Counted"]));
+      if (showCounted) headCells.push(el("th", { title: "Counts towards the season points" }, ["Counted"]));
       table.appendChild(el("thead", {}, [el("tr", {}, headCells)]));
       var tbody = el("tbody");
       pilot.results.forEach(function (r) {
@@ -912,21 +924,21 @@
     card.appendChild(el("h2", {}, ["Ranking order"]));
     card.appendChild(el("p", {}, [dates.line + "."]));
     card.appendChild(el("p", {}, [
-      "From " + doc.season + ", a pilot's season score is the sum of their " + k + " best results ",
+      "From " + doc.season + ", a pilot's points are the sum of their " + k + " best results ",
       "(all of them, if they have fewer than " + k + "). Pilots are ordered by, in sequence:",
     ]));
     var list = el("ol");
     [
-      "Season score (" + k + " best results)",
+      "Points (" + k + " best results)",
       "Wins, then Top 2, Top 4, Top 8 and Top 16 finishes, over the whole season",
-      "Points per Top 32 finish (all results, Points ÷ Starts), compared exactly",
+      "Average points per Top 32 finish, over all results (not only the " + k + " best), compared exactly",
       "Starts (Top 32 finishes), more ranks higher",
       "Best placements: each pilot's placements from best to worst, compared one by one",
     ].forEach(function (item) { list.appendChild(el("li", {}, [item])); });
     card.appendChild(list);
     card.appendChild(el("p", { class: "note" }, [
       "Pilots still equal after all of these share the rank, shown as “=N” (for example 1, =2, =2, 4). ",
-      "A pilot's profile marks which results count towards the score. A weekly win goes to the pilot ",
+      "A pilot's profile marks which results count towards the points. A weekly win goes to the pilot ",
       "ranked first, by the same order, on the results of one week; pilots sharing first place each ",
       "get one. Every week is a full 7-day window counted from the season start (" + dates.firstDay +
       " to " + dates.lastDay + "). ",
