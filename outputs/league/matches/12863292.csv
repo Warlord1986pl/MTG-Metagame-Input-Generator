@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863292,2026-12-28,C32,Challenge,QF,fazparte,3106246,NuBlkAu,1719515,2,1,Boros Energy,U
+12863292,2026-12-28,C32,Challenge,QF,GWT,3544040,DemianDesposito10,2747375,2,0,Azorius Control,Boros Energy
+12863292,2026-12-28,C32,Challenge,QF,Capitano_CL,535716,Boucha,844369,2,0,Eldrazi Tron,Amulet Titan
+12863292,2026-12-28,C32,Challenge,QF,Rvng,649380,Suechtler,962368,2,1,Goryo's Vengeance,Prowess
+12863292,2026-12-28,C32,Challenge,SF,Capitano_CL,535716,fazparte,3106246,2,1,Eldrazi Tron,Boros Energy
+12863292,2026-12-28,C32,Challenge,SF,Rvng,649380,GWT,3544040,2,1,Goryo's Vengeance,Azorius Control
+12863292,2026-12-28,C32,Challenge,F,Capitano_CL,535716,Rvng,649380,2,0,Eldrazi Tron,Goryo's Vengeance

@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863290,2026-12-28,C32,Challenge,QF,klien7,2564773,HouseOfManaMTG,2669359,1,0,Grixis Reanimator,Eldrazi Tron
+12863290,2026-12-28,C32,Challenge,QF,Capitano_CL,535716,Marvin_Dalkiri,1516253,2,1,Eldrazi Tron,Boros Energy
+12863290,2026-12-28,C32,Challenge,QF,Fransadness,3143623,4FunNoWin,3479773,2,1,Boros Energy,Domain Zoo
+12863290,2026-12-28,C32,Challenge,QF,kattsu,3405528,VitorCarvalho01,3295882,2,0,Eldrazi Tron,Amulet Titan
+12863290,2026-12-28,C32,Challenge,SF,Capitano_CL,535716,kattsu,3405528,2,1,Eldrazi Tron,Eldrazi Tron
+12863290,2026-12-28,C32,Challenge,SF,klien7,2564773,Fransadness,3143623,2,1,Grixis Reanimator,Boros Energy
+12863290,2026-12-28,C32,Challenge,F,klien7,2564773,Capitano_CL,535716,2,1,Grixis Reanimator,Eldrazi Tron
