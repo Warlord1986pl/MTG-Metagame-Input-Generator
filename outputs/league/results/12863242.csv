@@ -1,0 +1,33 @@
+EventID,EventDate,Tier,EventClass,Pilot,LoginID,Place,Deck,DeckGuess,LeaguePoints,SwissRank,SwissPoints,OMWP,GWP,OGWP
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Rvng,649380,1,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,10,4,24,0.61111,0.80000,0.56381
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Jumba,2618500,2,NEEDS_MANUAL_REVIEW,Eldrazi Tron,8,7,21,0.64815,0.68182,0.59601
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,hugofreitas1,1997683,3,NEEDS_MANUAL_REVIEW,Ruby Storm,6,3,24,0.64762,0.70833,0.59396
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,leandru,1546166,4,NEEDS_MANUAL_REVIEW,Eldrazi Tron,6,8,21,0.62624,0.66667,0.56569
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,littledarwin,45519,5,NEEDS_MANUAL_REVIEW,Dimir Midrange,4,1,24,0.72840,0.77273,0.63130
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Costola91,2625495,6,NEEDS_MANUAL_REVIEW,Affinity,4,2,24,0.66226,0.77273,0.58799
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,DcNo,2675525,7,NEEDS_MANUAL_REVIEW,Boros Energy,4,5,24,0.59259,0.65385,0.54335
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,duke12,6062,8,NEEDS_MANUAL_REVIEW,Affinity,4,6,21,0.70547,0.60870,0.61436
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Game_Night,2657742,9,NEEDS_MANUAL_REVIEW,Eldrazi Tron,2,9,21,0.60617,0.68182,0.55379
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,_Logic_,2164854,10,NEEDS_MANUAL_REVIEW,Abzan Blink,2,10,21,0.59259,0.60000,0.55874
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Porks,2796105,11,NEEDS_MANUAL_REVIEW,Eldrazi Tron,2,11,21,0.58642,0.68182,0.53300
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Cachorrowo,2720911,12,NEEDS_MANUAL_REVIEW,Ruby Storm,2,12,21,0.58025,0.70000,0.55270
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Boucha,844369,13,Amulet Titan,,2,13,21,0.55855,0.64000,0.53309
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Milkshake_,3270024,14,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,2,14,21,0.55732,0.64000,0.52950
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Spezzagatti23,3000749,15,NEEDS_MANUAL_REVIEW,Dimir Midrange,2,15,21,0.53858,0.65217,0.52656
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,meanfannypack,1703735,16,NEEDS_MANUAL_REVIEW,Esper Blink,2,16,21,0.53704,0.62500,0.50769
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,DJK3V1N,2717078,17,NEEDS_MANUAL_REVIEW,Eldrazi Tron,0,17,21,0.53333,0.71429,0.52043
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,mERAZED,3150538,18,Amulet Titan,,0,18,21,0.53263,0.71429,0.50362
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,TSPJendrek,1205798,19,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,0,19,21,0.51852,0.66667,0.49083
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,MeninoNey,2903591,20,NEEDS_MANUAL_REVIEW,Dimir Midrange,0,20,21,0.51698,0.65217,0.50518
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,MAFS,2121091,21,NEEDS_MANUAL_REVIEW,Abzan Blink,0,21,21,0.49683,0.69565,0.50335
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Sarlanga,643454,22,NEEDS_MANUAL_REVIEW,Boros Energy,0,22,21,0.48889,0.66667,0.49398
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,HarmlessPact,2914248,23,NEEDS_MANUAL_REVIEW,Ruby Storm,0,23,18,0.67593,0.59091,0.60489
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,DskBayWolf,3220713,24,NEEDS_MANUAL_REVIEW,Dimir Midrange,0,24,18,0.65485,0.57143,0.60100
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,1n5aN3,943205,25,NEEDS_MANUAL_REVIEW,Affinity,0,25,18,0.64321,0.58333,0.58443
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Clamavus,2801542,26,NEEDS_MANUAL_REVIEW,Dimir Midrange,0,26,18,0.64198,0.57143,0.57672
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,MynameisSylar,529976,27,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,0,27,18,0.63933,0.63636,0.56614
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,elBB,3003904,28,NEEDS_MANUAL_REVIEW,Affinity,0,28,18,0.63426,0.58333,0.58228
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,MJ_23,814429,29,Prowess,,0,29,18,0.62346,0.63158,0.54921
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Aleksei01,3101944,30,NEEDS_MANUAL_REVIEW,Goryo's Vengeance,0,30,18,0.62059,0.59091,0.57338
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,dingzhen,3112571,31,NEEDS_MANUAL_REVIEW,Eldrazi Tron,0,31,18,0.60494,0.56522,0.54570
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,Mikol_,3193398,32,NEEDS_MANUAL_REVIEW,Boros Energy,0,32,18,0.59436,0.54545,0.56873

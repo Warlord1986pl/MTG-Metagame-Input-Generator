@@ -558,7 +558,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,1997683,hugofreitas1,20,0,False
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,3306092,Odin2015,21,0,False
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,638146,Endrju,22,0,True
-2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,2121091,MAFS,23,0,True
+2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,2121091,MAFS,23,0,False
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,3560970,_Atraxa_,24,0,True
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,3160934,BienTech,25,0,True
 2026-12-09,2026-12-11T01:17:16Z,12860568,Modern Challenge 32,challenge,modern,Winter 2026/27,1672563,doom580,26,0,True
@@ -582,7 +582,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,1997683,hugofreitas1,12,1,False
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,3436229,cs2376jr,13,1,True
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,3160934,BienTech,14,1,True
-2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,2042214,Selfeisek,15,1,True
+2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,2042214,Selfeisek,15,1,False
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,3306092,Odin2015,16,1,False
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,3511452,Craigpuncher,17,0,True
 2026-12-10,2026-12-12T00:17:30Z,12861730,Modern Challenge 32,challenge,modern,Winter 2026/27,3464807,Dark_Shine,18,0,True
@@ -641,7 +641,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,2618500,Jumba,7,2,True
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,2709546,Evariel,8,2,True
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,3535587,Venom01,9,1,True
-2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,2720911,Cachorrowo,10,1,True
+2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,2720911,Cachorrowo,10,1,False
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,3311758,Kollslaw,11,1,True
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,3041704,Linden_43,12,1,True
 2026-12-12,2026-12-14T00:18:05Z,12861744,Modern Challenge 32,challenge,modern,Winter 2026/27,2768684,Danielpena397,13,1,True
@@ -953,7 +953,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,2705240,Sorathrix,8,2,True
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,614372,1OR513N86,9,1,True
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,2702142,Nuserdog,10,1,True
-2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,1997683,hugofreitas1,11,1,True
+2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,1997683,hugofreitas1,11,1,False
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,2129541,Mistakenn,12,1,True
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,3571958,Haaland,13,1,True
 2026-12-17,2026-12-19T00:17:11Z,12862629,Modern Challenge 32,challenge,modern,Winter 2026/27,3154401,makaaaa,14,1,True
@@ -1001,7 +1001,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,3346301,AverageHasteEnjoyer,24,0,True
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,3477626,Serosocram,25,0,True
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,1210536,musasabi,26,0,False
-2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,1181017,JPA93,27,0,True
+2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,1181017,JPA93,27,0,False
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,2849121,Cyberpunker,28,0,True
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,3475761,_Dionysos_,29,0,True
 2026-12-18,2026-12-20T01:17:16Z,12862638,Modern Challenge 32,challenge,modern,Winter 2026/27,2450553,jtl005,30,0,True
@@ -1021,7 +1021,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,2325288,Lumek,12,1,True
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,2747375,DemianDesposito10,13,1,True
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,3062797,WorstShuffler,14,1,True
-2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,3535587,Venom01,15,1,True
+2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,3535587,Venom01,15,1,False
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,2911871,Elfoman_br,16,1,True
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,3385120,ttv_kingjulien,17,0,True
 2026-12-19,2026-12-21T02:17:12Z,12862644,Modern Challenge 16,challenge,modern,Winter 2026/27,1952341,ejk,18,0,True
@@ -1210,7 +1210,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,2665316,Skeptic2304,15,1,True
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,2130633,ShadowTitan1,16,1,True
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,3040474,ETBJezus,17,0,True
-2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,3342362,yolad,18,0,True
+2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,3342362,yolad,18,0,False
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,3069337,MorbidDrop,19,0,True
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,3306092,Odin2015,20,0,False
 2026-12-22,2026-12-24T03:17:07Z,12862673,Modern Challenge 32,challenge,modern,Winter 2026/27,2121091,MAFS,21,0,True
@@ -1394,7 +1394,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,962368,Suechtler,15,1,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,1163110,Antarctica,16,1,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,301933,Phryziel,17,0,True
-2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,2618500,Jumba,18,0,True
+2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,2618500,Jumba,18,0,False
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,3544040,GWT,19,0,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,3598396,NOSLE,20,0,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,2911871,Elfoman_br,21,0,True
@@ -1408,7 +1408,7 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,1049119,BERNASTORRES,29,0,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,3135040,nanab30,30,0,True
 2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,3477626,Serosocram,31,0,True
-2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,649380,Rvng,32,0,True
+2026-12-25,2026-12-27T00:17:05Z,12863263,Modern Challenge 32,challenge,modern,Winter 2026/27,649380,Rvng,32,0,False
 2026-12-26,2026-12-28T00:17:18Z,12863268,Modern Challenge 32,challenge,modern,Winter 2026/27,3342362,yolad,1,5,True
 2026-12-26,2026-12-28T00:17:18Z,12863268,Modern Challenge 32,challenge,modern,Winter 2026/27,2042214,Selfeisek,2,4,True
 2026-12-26,2026-12-28T00:17:18Z,12863268,Modern Challenge 32,challenge,modern,Winter 2026/27,3249208,_Bound_,3,3,True
@@ -1558,9 +1558,9 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,2636302,el-pollo-lolo,19,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,3466908,Kako_Ferrer,20,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,3040474,ETBJezus,21,0,True
-2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,2911871,Elfoman_br,22,0,True
+2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,2911871,Elfoman_br,22,0,False
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,2747375,DemianDesposito10,23,0,False
-2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,643454,Sarlanga,24,0,True
+2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,643454,Sarlanga,24,0,False
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,3311758,Kollslaw,25,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,2122697,kthanakit26,26,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863290,Modern Challenge 32,challenge,modern,Winter 2026/27,1742159,peter780108,27,0,False
@@ -1601,3 +1601,59 @@ EventDate,IngestedAt,EventID,EventName,EventType,Format,Season,LoginID,Name,Plac
 2026-12-28,2026-12-30T00:17:32Z,12863292,Modern Challenge 32,challenge,modern,Winter 2026/27,1559648,NHA37,30,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863292,Modern Challenge 32,challenge,modern,Winter 2026/27,2768684,Danielpena397,31,0,True
 2026-12-28,2026-12-30T00:17:32Z,12863292,Modern Challenge 32,challenge,modern,Winter 2026/27,3190187,MisterTwin,32,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,649380,Rvng,1,10,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2618500,Jumba,2,8,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,1997683,hugofreitas1,3,6,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,1546166,leandru,4,6,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,45519,littledarwin,5,4,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2625495,Costola91,6,4,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2675525,DcNo,7,4,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,6062,duke12,8,4,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2657742,Game_Night,9,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2164854,_Logic_,10,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2796105,Porks,11,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2720911,Cachorrowo,12,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,844369,Boucha,13,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3270024,Milkshake_,14,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3000749,Spezzagatti23,15,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,1703735,meanfannypack,16,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2717078,DJK3V1N,17,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3150538,mERAZED,18,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,1205798,TSPJendrek,19,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2903591,MeninoNey,20,0,False
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2121091,MAFS,21,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,643454,Sarlanga,22,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2914248,HarmlessPact,23,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3220713,DskBayWolf,24,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,943205,1n5aN3,25,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,2801542,Clamavus,26,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,529976,MynameisSylar,27,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3003904,elBB,28,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,814429,MJ_23,29,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3101944,Aleksei01,30,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3112571,dingzhen,31,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863242,Modern RC Super Qualifier,premier,modern,Winter 2026/27,3193398,Mikol_,32,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2185747,KingHairy,1,5,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,815932,unagieel,2,4,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2788118,RespectTheCat,3,3,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,1326026,nk20,4,3,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3565947,albertosd87,5,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2537600,haruhilmi24,6,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2042214,Selfeisek,7,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3412001,Taddy_99,8,2,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3342362,yolad,9,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2325288,Lumek,10,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,1181017,JPA93,11,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3479697,SimSala_le,12,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3535587,Venom01,13,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2708396,mikeleee,14,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,1824452,Ettore09,15,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2911871,Elfoman_br,16,1,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,139002,Dopedafi,17,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,3138889,Nanovo,18,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2628981,Manuel_Danninger,19,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2272105,pepeteam,20,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,1841923,Rhysiner,21,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,2564773,klien7,22,0,False
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,962368,Suechtler,23,0,True
+2026-12-29,2026-12-31T04:17:11Z,12863299,Modern Challenge 16,challenge,modern,Winter 2026/27,1162541,Hampuse1,24,0,True

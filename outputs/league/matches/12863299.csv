@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863299,2026-12-29,C16,Challenge,QF,KingHairy,2185747,Selfeisek,2042214,2,1,Goryo's Vengeance,Mono-Black Midrange
+12863299,2026-12-29,C16,Challenge,QF,nk20,1326026,haruhilmi24,2537600,2,1,Amulet Titan,Eldrazi Tron
+12863299,2026-12-29,C16,Challenge,QF,unagieel,815932,albertosd87,3565947,2,1,Affinity,Boros Energy
+12863299,2026-12-29,C16,Challenge,QF,RespectTheCat,2788118,Taddy_99,3412001,2,0,Esper Blink,Lantern
+12863299,2026-12-29,C16,Challenge,SF,KingHairy,2185747,RespectTheCat,2788118,2,1,Goryo's Vengeance,Esper Blink
+12863299,2026-12-29,C16,Challenge,SF,unagieel,815932,nk20,1326026,2,0,Affinity,Amulet Titan
+12863299,2026-12-29,C16,Challenge,F,KingHairy,2185747,unagieel,815932,2,1,Goryo's Vengeance,Affinity

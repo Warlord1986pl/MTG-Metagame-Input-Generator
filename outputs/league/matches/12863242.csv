@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,QF,Jumba,2618500,Costola91,2625495,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,QF,leandru,1546166,littledarwin,45519,2,1,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,QF,Rvng,649380,DcNo,2675525,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,QF,hugofreitas1,1997683,duke12,6062,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,SF,Rvng,649380,leandru,1546166,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,SF,Jumba,2618500,hugofreitas1,1997683,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
+12863242,2026-12-29,modern-rc-super-qualifier,Premier,F,Rvng,649380,Jumba,2618500,2,0,NEEDS_MANUAL_REVIEW,NEEDS_MANUAL_REVIEW
