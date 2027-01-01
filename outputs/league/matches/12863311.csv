@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863311,2026-12-30,C32,Challenge,QF,DelverOfBolts,2688845,nahuel10,1942357,2,1,Prowess,Azorius Control
+12863311,2026-12-30,C32,Challenge,QF,Kerrick_,133068,Gerardo94,2077747,2,1,Dimir Midrange,Azorius Control
+12863311,2026-12-30,C32,Challenge,QF,Tasigurr,2830441,Jumba,2618500,2,1,Belcher,Eldrazi Tron
+12863311,2026-12-30,C32,Challenge,QF,Rvng,649380,Rico_Suave,2439114,2,0,Goryo's Vengeance,Amulet Titan
+12863311,2026-12-30,C32,Challenge,SF,DelverOfBolts,2688845,Tasigurr,2830441,2,0,Prowess,Belcher
+12863311,2026-12-30,C32,Challenge,SF,Rvng,649380,Kerrick_,133068,2,0,Goryo's Vengeance,Dimir Midrange
+12863311,2026-12-30,C32,Challenge,F,Rvng,649380,DelverOfBolts,2688845,2,0,Goryo's Vengeance,Prowess

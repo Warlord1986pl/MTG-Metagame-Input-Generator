@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863308,2026-12-30,C32,Challenge,QF,RNicoF,2753736,HolaChico,3485421,2,1,Eldrazi Tron,Prowess
+12863308,2026-12-30,C32,Challenge,QF,TheTunnelingCat,1823353,Strongmind,3405199,2,1,Azorius Control,Boros Energy
+12863308,2026-12-30,C32,Challenge,QF,ETBJezus,3040474,internetsurfer09,803177,2,0,Dimir Midrange,Mono-White Midrange
+12863308,2026-12-30,C32,Challenge,QF,Archer365,2766856,_EzMud1,1820029,2,1,Boros Energy,Azorius Control
+12863308,2026-12-30,C32,Challenge,SF,Archer365,2766856,TheTunnelingCat,1823353,2,1,Boros Energy,Azorius Control
+12863308,2026-12-30,C32,Challenge,SF,ETBJezus,3040474,RNicoF,2753736,2,1,Dimir Midrange,Eldrazi Tron
+12863308,2026-12-30,C32,Challenge,F,ETBJezus,3040474,Archer365,2766856,2,0,Dimir Midrange,Boros Energy
