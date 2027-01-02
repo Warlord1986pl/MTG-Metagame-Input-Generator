@@ -1,0 +1,8 @@
+EventID,EventDate,Tier,EventClass,Round,WinnerPilot,WinnerLoginID,LoserPilot,LoserLoginID,WinnerGames,LoserGames,WinnerDeck,LoserDeck
+12863318,2026-12-31,C32,Challenge,QF,Linden_43,3041704,Mapletreefrog,1557079,2,1,Boros Energy,Esper Blink
+12863318,2026-12-31,C32,Challenge,QF,Game_Night,2657742,unagieel,815932,2,1,Tron,Affinity
+12863318,2026-12-31,C32,Challenge,QF,GWT,3544040,NickBolas90,2921975,2,0,Azorius Control,Yawgmoth
+12863318,2026-12-31,C32,Challenge,QF,E90_DeliveryBoy,3122660,Selfeisek,2042214,2,1,Belcher,Mono-Black Midrange
+12863318,2026-12-31,C32,Challenge,SF,Game_Night,2657742,GWT,3544040,2,0,Tron,Azorius Control
+12863318,2026-12-31,C32,Challenge,SF,Linden_43,3041704,E90_DeliveryBoy,3122660,2,1,Boros Energy,Belcher
+12863318,2026-12-31,C32,Challenge,F,Game_Night,2657742,Linden_43,3041704,2,0,Tron,Boros Energy
